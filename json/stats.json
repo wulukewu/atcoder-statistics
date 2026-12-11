@@ -29909,7 +29909,7 @@
         "color": "cyan"
       }
     },
-    "adt_all_20260630_2": {
+    "adt_all_20261211_1": {
       "abc215_e": {
         "name": "Chain Contestant",
         "point": 500.0,
@@ -29918,6 +29918,33 @@
         "variance": 0.2766677174313329,
         "difficulty": 1413,
         "color": "cyan"
+      },
+      "abc237_d": {
+        "name": "LR insertion",
+        "point": 400.0,
+        "solver_count": 11281,
+        "is_experimental": false,
+        "variance": 0.5137811087157221,
+        "difficulty": 544,
+        "color": "brown"
+      },
+      "abc329_c": {
+        "name": "Count xxx",
+        "point": 300.0,
+        "solver_count": 12079,
+        "is_experimental": false,
+        "variance": 0.47151019540748945,
+        "difficulty": 133,
+        "color": "grey"
+      },
+      "abc443_f": {
+        "name": "Non-Increasing Number",
+        "point": 525.0,
+        "solver_count": 1597,
+        "is_experimental": false,
+        "variance": 0.41452071187614786,
+        "difficulty": 1967,
+        "color": "blue"
       }
     },
     "adt_all_20261201_2": {
@@ -30139,15 +30166,6 @@
         "variance": 0.5006702243056567,
         "difficulty": 1217,
         "color": "cyan"
-      },
-      "abc355_c": {
-        "name": "Bingo 2",
-        "point": 300.0,
-        "solver_count": 11707,
-        "is_experimental": false,
-        "variance": 0.5128629453719826,
-        "difficulty": 317,
-        "color": "grey"
       },
       "abc419_d": {
         "name": "Substr Swap",
@@ -30891,15 +30909,6 @@
         "is_experimental": false,
         "variance": 0.38886666302912964,
         "difficulty": 1515,
-        "color": "cyan"
-      },
-      "abc442_f": {
-        "name": "Diagonal Separation 2",
-        "point": 500.0,
-        "solver_count": 3517,
-        "is_experimental": false,
-        "variance": 0.44794360481391526,
-        "difficulty": 1295,
         "color": "cyan"
       },
       "abc458_c": {
@@ -33072,15 +33081,6 @@
         "difficulty": -1207,
         "color": "grey"
       },
-      "abc302_c": {
-        "name": "Almost Equal",
-        "point": 250.0,
-        "solver_count": 9839,
-        "is_experimental": false,
-        "variance": 0.5258305909056179,
-        "difficulty": 469,
-        "color": "brown"
-      },
       "abc325_b": {
         "name": "World Meeting",
         "point": 250.0,
@@ -33265,44 +33265,6 @@
         "variance": 0.9172899382372894,
         "difficulty": -661,
         "color": "grey"
-      }
-    },
-    "adt_all_20261027_1": {
-      "abc237_d": {
-        "name": "LR insertion",
-        "point": 400.0,
-        "solver_count": 11281,
-        "is_experimental": false,
-        "variance": 0.5137811087157221,
-        "difficulty": 544,
-        "color": "brown"
-      },
-      "abc321_e": {
-        "name": "Complete Binary Tree",
-        "point": 450.0,
-        "solver_count": 3440,
-        "is_experimental": false,
-        "variance": 0.27716172895946045,
-        "difficulty": 1627,
-        "color": "blue"
-      },
-      "abc370_c": {
-        "name": "Word Ladder",
-        "point": 300.0,
-        "solver_count": 12314,
-        "is_experimental": false,
-        "variance": 0.3314102003919973,
-        "difficulty": 176,
-        "color": "grey"
-      },
-      "abc426_f": {
-        "name": "Clearance",
-        "point": 525.0,
-        "solver_count": 2378,
-        "is_experimental": false,
-        "variance": 0.43855363341906134,
-        "difficulty": 1776,
-        "color": "blue"
       }
     },
     "adt_all_20260918_2": {
@@ -33916,7 +33878,7 @@
         "color": "green"
       }
     },
-    "adt_all_20260904_2": {
+    "adt_all_20261211_2": {
       "abc242_d": {
         "name": "ABC Transform",
         "point": 400.0,
@@ -33926,14 +33888,32 @@
         "difficulty": 1286,
         "color": "cyan"
       },
-      "abc263_e": {
-        "name": "Sugoroku 3",
-        "point": 500.0,
-        "solver_count": 3459,
+      "abc355_c": {
+        "name": "Bingo 2",
+        "point": 300.0,
+        "solver_count": 11707,
         "is_experimental": false,
-        "variance": 0.4064960298077502,
-        "difficulty": 1659,
-        "color": "blue"
+        "variance": 0.5128629453719826,
+        "difficulty": 317,
+        "color": "grey"
+      },
+      "abc418_e": {
+        "name": "Trapezium",
+        "point": 475.0,
+        "solver_count": 4319,
+        "is_experimental": false,
+        "variance": 0.36384679483668786,
+        "difficulty": 1282,
+        "color": "cyan"
+      },
+      "abc442_f": {
+        "name": "Diagonal Separation 2",
+        "point": 500.0,
+        "solver_count": 3517,
+        "is_experimental": false,
+        "variance": 0.44794360481391526,
+        "difficulty": 1295,
+        "color": "cyan"
       }
     },
     "adt_all_20260624_2": {
@@ -35577,15 +35557,6 @@
         "is_experimental": false,
         "variance": 0.6335042153514802
       },
-      "abc330_b": {
-        "name": "Minimize Abs 1",
-        "point": 200.0,
-        "solver_count": 13171,
-        "is_experimental": false,
-        "variance": 0.6018166691588078,
-        "difficulty": -88,
-        "color": "grey"
-      },
       "abc465_c": {
         "name": "Reverse Permutation",
         "point": 300.0,
@@ -36276,6 +36247,17 @@
         "variance": 0.4233650655037893,
         "difficulty": 1016,
         "color": "green"
+      }
+    },
+    "adt_all_20260904_2": {
+      "abc263_e": {
+        "name": "Sugoroku 3",
+        "point": 500.0,
+        "solver_count": 3459,
+        "is_experimental": false,
+        "variance": 0.4064960298077502,
+        "difficulty": 1659,
+        "color": "blue"
       }
     },
     "adt_all_20261127_2": {
@@ -37376,15 +37358,6 @@
         "difficulty": -533,
         "color": "grey"
       },
-      "abc326_a": {
-        "name": "2UP3DOWN",
-        "point": 100.0,
-        "solver_count": 18027,
-        "is_experimental": false,
-        "variance": 0.7306814966111987,
-        "difficulty": -665,
-        "color": "grey"
-      },
       "abc362_c": {
         "name": "Sum = 0",
         "point": 350.0,
@@ -37928,15 +37901,6 @@
         "variance": 0.4122098150981764,
         "difficulty": -45,
         "color": "grey"
-      },
-      "abc402_b": {
-        "name": "Restaurant Queue",
-        "point": 200.0,
-        "solver_count": 14417,
-        "is_experimental": false,
-        "variance": 0.4421866787884581,
-        "difficulty": -680,
-        "color": "grey"
       }
     },
     "adt_medium_20240319_3": {
@@ -38427,15 +38391,6 @@
         "variance": 0.882513608322859,
         "difficulty": -1100,
         "color": "grey"
-      },
-      "abc400_a": {
-        "name": "ABC400 Party",
-        "point": 100.0,
-        "solver_count": 18629,
-        "is_experimental": false,
-        "variance": 0.9922299937452738,
-        "difficulty": -1201,
-        "color": "grey"
       }
     },
     "adt_all_20260901_1": {
@@ -38801,15 +38756,6 @@
         "is_experimental": false,
         "variance": 0.3700753810128172,
         "difficulty": -714,
-        "color": "grey"
-      },
-      "abc329_c": {
-        "name": "Count xxx",
-        "point": 300.0,
-        "solver_count": 12079,
-        "is_experimental": false,
-        "variance": 0.47151019540748945,
-        "difficulty": 133,
         "color": "grey"
       },
       "abc459_a": {
@@ -39416,6 +39362,53 @@
         "is_experimental": false,
         "variance": 0.7797944196417872,
         "difficulty": -835,
+        "color": "grey"
+      }
+    },
+    "adt_easy_20261211_2": {
+      "abc302_c": {
+        "name": "Almost Equal",
+        "point": 250.0,
+        "solver_count": 9839,
+        "is_experimental": false,
+        "variance": 0.5258305909056179,
+        "difficulty": 469,
+        "color": "brown"
+      },
+      "abc326_a": {
+        "name": "2UP3DOWN",
+        "point": 100.0,
+        "solver_count": 18027,
+        "is_experimental": false,
+        "variance": 0.7306814966111987,
+        "difficulty": -665,
+        "color": "grey"
+      },
+      "abc335_b": {
+        "name": "Tetrahedral Number",
+        "point": 150.0,
+        "solver_count": 16030,
+        "is_experimental": false,
+        "variance": 0.6259143637670158,
+        "difficulty": -416,
+        "color": "grey"
+      },
+      "abc342_b": {
+        "name": "Which is ahead?",
+        "point": 200.0,
+        "solver_count": 14277,
+        "is_experimental": false,
+        "variance": 0.37413757272038495,
+        "difficulty": -378,
+        "color": "grey"
+      },
+      "abc408_a": {
+        "name": "Timeout",
+        "point": 150.0,
+        "solver_count": 14680,
+        "is_experimental": false,
+        "variance": 0.6510251984688895,
+        "difficulty": -537,
         "color": "grey"
       }
     },
@@ -40419,6 +40412,35 @@
         "color": "green"
       }
     },
+    "adt_all_20261027_1": {
+      "abc321_e": {
+        "name": "Complete Binary Tree",
+        "point": 450.0,
+        "solver_count": 3440,
+        "is_experimental": false,
+        "variance": 0.27716172895946045,
+        "difficulty": 1627,
+        "color": "blue"
+      },
+      "abc370_c": {
+        "name": "Word Ladder",
+        "point": 300.0,
+        "solver_count": 12314,
+        "is_experimental": false,
+        "variance": 0.3314102003919973,
+        "difficulty": 176,
+        "color": "grey"
+      },
+      "abc426_f": {
+        "name": "Clearance",
+        "point": 525.0,
+        "solver_count": 2378,
+        "is_experimental": false,
+        "variance": 0.43855363341906134,
+        "difficulty": 1776,
+        "color": "blue"
+      }
+    },
     "adt_easy_20261104_1": {
       "abc322_a": {
         "name": "First ABC 2",
@@ -40828,6 +40850,53 @@
         "color": "cyan"
       }
     },
+    "adt_easy_20261211_1": {
+      "abc330_b": {
+        "name": "Minimize Abs 1",
+        "point": 200.0,
+        "solver_count": 13171,
+        "is_experimental": false,
+        "variance": 0.6018166691588078,
+        "difficulty": -88,
+        "color": "grey"
+      },
+      "abc344_c": {
+        "name": "A+B+C",
+        "point": 250.0,
+        "solver_count": 14856,
+        "is_experimental": false,
+        "variance": 0.6058636871852602,
+        "difficulty": 131,
+        "color": "grey"
+      },
+      "abc385_a": {
+        "name": "Equally",
+        "point": 100.0,
+        "solver_count": 15005,
+        "is_experimental": false,
+        "variance": 0.8135901661105026,
+        "difficulty": -938,
+        "color": "grey"
+      },
+      "abc400_a": {
+        "name": "ABC400 Party",
+        "point": 100.0,
+        "solver_count": 18629,
+        "is_experimental": false,
+        "variance": 0.9922299937452738,
+        "difficulty": -1201,
+        "color": "grey"
+      },
+      "abc402_b": {
+        "name": "Restaurant Queue",
+        "point": 200.0,
+        "solver_count": 14417,
+        "is_experimental": false,
+        "variance": 0.4421866787884581,
+        "difficulty": -680,
+        "color": "grey"
+      }
+    },
     "adt_all_20260814_1": {
       "abc330_d": {
         "name": "Counting Ls",
@@ -41015,35 +41084,6 @@
         "is_experimental": false,
         "variance": 0.486689062846823,
         "difficulty": 200,
-        "color": "grey"
-      }
-    },
-    "adt_easy_20260910_1": {
-      "abc335_b": {
-        "name": "Tetrahedral Number",
-        "point": 150.0,
-        "solver_count": 16030,
-        "is_experimental": false,
-        "variance": 0.6259143637670158,
-        "difficulty": -416,
-        "color": "grey"
-      },
-      "abc396_a": {
-        "name": "Triple Four",
-        "point": 100.0,
-        "solver_count": 17611,
-        "is_experimental": false,
-        "variance": 0.8405066496724384,
-        "difficulty": -958,
-        "color": "grey"
-      },
-      "abc457_a": {
-        "name": "Array",
-        "point": 100.0,
-        "solver_count": 13252,
-        "is_experimental": false,
-        "variance": 1.2124263490963676,
-        "difficulty": -972,
         "color": "grey"
       }
     },
@@ -41319,26 +41359,6 @@
         "color": "grey"
       }
     },
-    "adt_easy_20260908_2": {
-      "abc342_b": {
-        "name": "Which is ahead?",
-        "point": 200.0,
-        "solver_count": 14277,
-        "is_experimental": false,
-        "variance": 0.37413757272038495,
-        "difficulty": -378,
-        "color": "grey"
-      },
-      "abc347_b": {
-        "name": "Substring",
-        "point": 200.0,
-        "solver_count": 16071,
-        "is_experimental": false,
-        "variance": 0.6333032548372891,
-        "difficulty": -238,
-        "color": "grey"
-      }
-    },
     "adt_easy_20260616_2": {
       "abc343_c": {
         "name": "343",
@@ -41359,26 +41379,6 @@
         "variance": 0.8133134613546227,
         "difficulty": -793,
         "color": "grey"
-      }
-    },
-    "adt_all_20260807_2": {
-      "abc344_c": {
-        "name": "A+B+C",
-        "point": 250.0,
-        "solver_count": 14856,
-        "is_experimental": false,
-        "variance": 0.6058636871852602,
-        "difficulty": 131,
-        "color": "grey"
-      },
-      "abc373_d": {
-        "name": "Hidden Weights",
-        "point": 400.0,
-        "solver_count": 8735,
-        "is_experimental": false,
-        "variance": 0.5307203287282373,
-        "difficulty": 765,
-        "color": "brown"
       }
     },
     "adt_hard_20240523_2": {
@@ -41517,6 +41517,17 @@
         "variance": 0.24145008609874788,
         "difficulty": 2357,
         "color": "yellow"
+      }
+    },
+    "adt_easy_20260908_2": {
+      "abc347_b": {
+        "name": "Substring",
+        "point": 200.0,
+        "solver_count": 16071,
+        "is_experimental": false,
+        "variance": 0.6333032548372891,
+        "difficulty": -238,
+        "color": "grey"
       }
     },
     "adt_all_20261112_1": {
@@ -42210,15 +42221,6 @@
         "variance": 0.4160185123269001,
         "difficulty": 1819,
         "color": "blue"
-      },
-      "abc408_a": {
-        "name": "Timeout",
-        "point": 150.0,
-        "solver_count": 14680,
-        "is_experimental": false,
-        "variance": 0.6510251984688895,
-        "difficulty": -537,
-        "color": "grey"
       }
     },
     "adt_all_20241128_1": {
@@ -42418,6 +42420,17 @@
         "variance": 0.2891479451982466,
         "difficulty": 1722,
         "color": "blue"
+      }
+    },
+    "adt_all_20260807_2": {
+      "abc373_d": {
+        "name": "Hidden Weights",
+        "point": 400.0,
+        "solver_count": 8735,
+        "is_experimental": false,
+        "variance": 0.5307203287282373,
+        "difficulty": 765,
+        "color": "brown"
       }
     },
     "adt_all_20250115_2": {
@@ -42805,53 +42818,6 @@
         "color": "green"
       }
     },
-    "adt_easy_20261030_1": {
-      "abc385_a": {
-        "name": "Equally",
-        "point": 100.0,
-        "solver_count": 15005,
-        "is_experimental": false,
-        "variance": 0.8135901661105026,
-        "difficulty": -938,
-        "color": "grey"
-      },
-      "abc404_b": {
-        "name": "Grid Rotation",
-        "point": 250.0,
-        "solver_count": 11480,
-        "is_experimental": false,
-        "variance": 0.40714796508920786,
-        "difficulty": 83,
-        "color": "grey"
-      },
-      "abc409_b": {
-        "name": "Citation",
-        "point": 200.0,
-        "solver_count": 13547,
-        "is_experimental": false,
-        "variance": 0.8049227438136893,
-        "difficulty": -61,
-        "color": "grey"
-      },
-      "abc424_a": {
-        "name": "Isosceles",
-        "point": 200.0,
-        "solver_count": 13676,
-        "is_experimental": false,
-        "variance": 1.0285602203368287,
-        "difficulty": -1404,
-        "color": "grey"
-      },
-      "abc440_c": {
-        "name": "Striped Horse",
-        "point": 300.0,
-        "solver_count": 8360,
-        "is_experimental": false,
-        "variance": 0.4871115621773134,
-        "difficulty": 631,
-        "color": "brown"
-      }
-    },
     "adt_all_20260311_2": {
       "abc385_d": {
         "name": "Santa Claus 2",
@@ -43057,6 +43023,26 @@
         "variance": 0.43866713526586804,
         "difficulty": 919,
         "color": "green"
+      }
+    },
+    "adt_easy_20260910_1": {
+      "abc396_a": {
+        "name": "Triple Four",
+        "point": 100.0,
+        "solver_count": 17611,
+        "is_experimental": false,
+        "variance": 0.8405066496724384,
+        "difficulty": -958,
+        "color": "grey"
+      },
+      "abc457_a": {
+        "name": "Array",
+        "point": 100.0,
+        "solver_count": 13252,
+        "is_experimental": false,
+        "variance": 1.2124263490963676,
+        "difficulty": -972,
+        "color": "grey"
       }
     },
     "adt_easy_20260916_1": {
@@ -43336,6 +43322,44 @@
         "color": "grey"
       }
     },
+    "adt_easy_20261030_1": {
+      "abc404_b": {
+        "name": "Grid Rotation",
+        "point": 250.0,
+        "solver_count": 11480,
+        "is_experimental": false,
+        "variance": 0.40714796508920786,
+        "difficulty": 83,
+        "color": "grey"
+      },
+      "abc409_b": {
+        "name": "Citation",
+        "point": 200.0,
+        "solver_count": 13547,
+        "is_experimental": false,
+        "variance": 0.8049227438136893,
+        "difficulty": -61,
+        "color": "grey"
+      },
+      "abc424_a": {
+        "name": "Isosceles",
+        "point": 200.0,
+        "solver_count": 13676,
+        "is_experimental": false,
+        "variance": 1.0285602203368287,
+        "difficulty": -1404,
+        "color": "grey"
+      },
+      "abc440_c": {
+        "name": "Striped Horse",
+        "point": 300.0,
+        "solver_count": 8360,
+        "is_experimental": false,
+        "variance": 0.4871115621773134,
+        "difficulty": 631,
+        "color": "brown"
+      }
+    },
     "adt_medium_20250625_3": {
       "abc404_d": {
         "name": "Goin' to the Zoo",
@@ -43596,26 +43620,6 @@
         "color": "brown"
       }
     },
-    "adt_all_20251118_3": {
-      "abc418_e": {
-        "name": "Trapezium",
-        "point": 475.0,
-        "solver_count": 4319,
-        "is_experimental": false,
-        "variance": 0.36384679483668786,
-        "difficulty": 1282,
-        "color": "cyan"
-      },
-      "abc427_d": {
-        "name": "The Simple Game",
-        "point": 425.0,
-        "solver_count": 5401,
-        "is_experimental": false,
-        "variance": 0.36004647923922967,
-        "difficulty": 981,
-        "color": "green"
-      }
-    },
     "adt_all_20260518_1": {
       "abc418_f": {
         "name": "We're teapots",
@@ -43772,6 +43776,17 @@
         "variance": 0.35941309591026577,
         "difficulty": 1584,
         "color": "cyan"
+      }
+    },
+    "adt_all_20251118_3": {
+      "abc427_d": {
+        "name": "The Simple Game",
+        "point": 425.0,
+        "solver_count": 5401,
+        "is_experimental": false,
+        "variance": 0.36004647923922967,
+        "difficulty": 981,
+        "color": "green"
       }
     },
     "adt_all_20260603_2": {
@@ -44061,17 +44076,6 @@
         "variance": 0.32563189514112806,
         "difficulty": 1355,
         "color": "cyan"
-      }
-    },
-    "adt_all_20260716_1": {
-      "abc443_f": {
-        "name": "Non-Increasing Number",
-        "point": 525.0,
-        "solver_count": 1597,
-        "is_experimental": false,
-        "variance": 0.41452071187614786,
-        "difficulty": 1967,
-        "color": "blue"
       }
     },
     "adt_all_20260528_2": {
@@ -51645,6 +51649,33 @@
         "name": "Specimen Testing in Two Rooms",
         "point": null,
         "solver_count": 55
+      }
+    },
+    "awc0220": {
+      "awc0220_a": {
+        "name": "Returning from the Mountain",
+        "point": null,
+        "solver_count": null
+      },
+      "awc0220_b": {
+        "name": "Lighting Records and the Broken Light Bulb",
+        "point": null,
+        "solver_count": null
+      },
+      "awc0220_c": {
+        "name": "Tower Conquest",
+        "point": null,
+        "solver_count": null
+      },
+      "awc0220_d": {
+        "name": "Delivery District Chosen by Lottery",
+        "point": null,
+        "solver_count": null
+      },
+      "awc0220_e": {
+        "name": "Reversing Cards in Groups of Four",
+        "point": null,
+        "solver_count": null
       }
     },
     "awtf2024-open": {
