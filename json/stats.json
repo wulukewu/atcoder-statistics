@@ -13988,15 +13988,6 @@
         "difficulty": 864,
         "color": "green"
       },
-      "abc480_f": {
-        "name": "Cake Cutting",
-        "point": 525.0,
-        "solver_count": 1565,
-        "is_experimental": false,
-        "variance": 0.33076765614922204,
-        "difficulty": 1840,
-        "color": "blue"
-      },
       "abc480_g": {
         "name": "Zonal Score Minimization",
         "point": 600.0,
@@ -29656,15 +29647,6 @@
         "variance": 0.4928035504083615,
         "difficulty": 827,
         "color": "green"
-      },
-      "abc407_e": {
-        "name": "Most Valuable Parentheses",
-        "point": 450.0,
-        "solver_count": 4223,
-        "is_experimental": false,
-        "variance": 0.6111999996096611,
-        "difficulty": 1531,
-        "color": "cyan"
       }
     },
     "adt_easy_20261009_1": {
@@ -31004,15 +30986,6 @@
         "difficulty": 1719,
         "color": "blue"
       },
-      "abc283_c": {
-        "name": "Cash Register",
-        "point": 300.0,
-        "solver_count": 12917,
-        "is_experimental": false,
-        "variance": 0.4896979923966817,
-        "difficulty": -207,
-        "color": "grey"
-      },
       "abc344_d": {
         "name": "String Bags",
         "point": 425.0,
@@ -31355,15 +31328,6 @@
         "variance": 0.37719923334956507,
         "difficulty": -237,
         "color": "grey"
-      },
-      "abc233_c": {
-        "name": "Product",
-        "point": 300.0,
-        "solver_count": 10440,
-        "is_experimental": false,
-        "variance": 0.36009720583088556,
-        "difficulty": 604,
-        "color": "brown"
       },
       "abc412_a": {
         "name": "Task Failed Successfully",
@@ -32076,15 +32040,6 @@
         "difficulty": -229,
         "color": "grey"
       },
-      "abc309_a": {
-        "name": "Nine",
-        "point": 100.0,
-        "solver_count": 15449,
-        "is_experimental": false,
-        "variance": 0.8998351231082851,
-        "difficulty": -756,
-        "color": "grey"
-      },
       "abc321_b": {
         "name": "Cutoff",
         "point": 200.0,
@@ -32757,15 +32712,6 @@
         "difficulty": -152,
         "color": "grey"
       },
-      "abc322_c": {
-        "name": "Festival",
-        "point": 300.0,
-        "solver_count": 17114,
-        "is_experimental": false,
-        "variance": 0.7466076803352406,
-        "difficulty": -56,
-        "color": "grey"
-      },
       "abc416_b": {
         "name": "1D Akari",
         "point": 250.0,
@@ -32784,6 +32730,53 @@
         "is_experimental": false,
         "variance": 0.5499714343099007,
         "difficulty": -748,
+        "color": "grey"
+      }
+    },
+    "adt_easy_20261214_1": {
+      "abc233_c": {
+        "name": "Product",
+        "point": 300.0,
+        "solver_count": 10440,
+        "is_experimental": false,
+        "variance": 0.36009720583088556,
+        "difficulty": 604,
+        "color": "brown"
+      },
+      "abc265_b": {
+        "name": "Explore",
+        "point": 200.0,
+        "solver_count": 11251,
+        "is_experimental": false,
+        "variance": 0.4100443840071406,
+        "difficulty": 13,
+        "color": "grey"
+      },
+      "abc309_a": {
+        "name": "Nine",
+        "point": 100.0,
+        "solver_count": 15449,
+        "is_experimental": false,
+        "variance": 0.8998351231082851,
+        "difficulty": -756,
+        "color": "grey"
+      },
+      "abc332_a": {
+        "name": "Online Shopping",
+        "point": 100.0,
+        "solver_count": 15758,
+        "is_experimental": false,
+        "variance": 0.6112229750822679,
+        "difficulty": -1099,
+        "color": "grey"
+      },
+      "abc401_b": {
+        "name": "Unauthorized",
+        "point": 200.0,
+        "solver_count": 16880,
+        "is_experimental": false,
+        "variance": 0.3537722075693164,
+        "difficulty": -807,
         "color": "grey"
       }
     },
@@ -35038,7 +35031,7 @@
         "color": "grey"
       }
     },
-    "adt_hard_20240606_2": {
+    "adt_all_20261214_2": {
       "abc250_e": {
         "name": "Prefix Equality",
         "point": 500.0,
@@ -35046,6 +35039,33 @@
         "is_experimental": false,
         "variance": 0.3852867836815522,
         "difficulty": 1421,
+        "color": "cyan"
+      },
+      "abc308_c": {
+        "name": "Standings",
+        "point": 300.0,
+        "solver_count": 10853,
+        "is_experimental": false,
+        "variance": 0.5978857911232915,
+        "difficulty": 605,
+        "color": "brown"
+      },
+      "abc406_d": {
+        "name": "Garbage Removal",
+        "point": 400.0,
+        "solver_count": 7839,
+        "is_experimental": false,
+        "variance": 0.5084530881643639,
+        "difficulty": 694,
+        "color": "brown"
+      },
+      "abc436_f": {
+        "name": "Starry Landscape Photo",
+        "point": 500.0,
+        "solver_count": 3153,
+        "is_experimental": false,
+        "variance": 0.38587316199432814,
+        "difficulty": 1336,
         "color": "cyan"
       }
     },
@@ -35476,15 +35496,6 @@
         "difficulty": 1764,
         "color": "blue"
       },
-      "abc308_c": {
-        "name": "Standings",
-        "point": 300.0,
-        "solver_count": 10853,
-        "is_experimental": false,
-        "variance": 0.5978857911232915,
-        "difficulty": 605,
-        "color": "brown"
-      },
       "abc451_e": {
         "name": "Tree Distance",
         "point": 475.0,
@@ -35613,13 +35624,6 @@
         "variance": 0.6704658542830154,
         "difficulty": -754,
         "color": "grey"
-      },
-      "abc299_a": {
-        "name": "Treasure Chest",
-        "point": 100.0,
-        "solver_count": 13335,
-        "is_experimental": false,
-        "variance": 0.6335042153514802
       },
       "abc465_c": {
         "name": "Reverse Permutation",
@@ -36467,35 +36471,6 @@
         "color": "grey"
       }
     },
-    "adt_easy_20261001_1": {
-      "abc265_b": {
-        "name": "Explore",
-        "point": 200.0,
-        "solver_count": 11251,
-        "is_experimental": false,
-        "variance": 0.4100443840071406,
-        "difficulty": 13,
-        "color": "grey"
-      },
-      "abc282_a": {
-        "name": "Generalized ABC",
-        "point": 100.0,
-        "solver_count": 14935,
-        "is_experimental": false,
-        "variance": 0.8131341216240543,
-        "difficulty": -1239,
-        "color": "grey"
-      },
-      "abc380_b": {
-        "name": "Hurdle Parsing",
-        "point": 200.0,
-        "solver_count": 14906,
-        "is_experimental": false,
-        "variance": 0.36047200837852195,
-        "difficulty": -683,
-        "color": "grey"
-      }
-    },
     "adt_medium_20240227_3": {
       "abc265_d": {
         "name": "Iroha and Haiku (New ABC Edition)",
@@ -37093,15 +37068,6 @@
         "variance": 0.4057579792821033,
         "difficulty": 842,
         "color": "green"
-      },
-      "abc285_b": {
-        "name": "Longest Uncommon Prefix",
-        "point": 200.0,
-        "solver_count": 11263,
-        "is_experimental": false,
-        "variance": 0.3680222062839597,
-        "difficulty": -123,
-        "color": "grey"
       }
     },
     "adt_all_20261014_1": {
@@ -37275,15 +37241,6 @@
         "is_experimental": false,
         "variance": 0.3398005344204406,
         "difficulty": 349,
-        "color": "grey"
-      },
-      "abc332_a": {
-        "name": "Online Shopping",
-        "point": 100.0,
-        "solver_count": 15758,
-        "is_experimental": false,
-        "variance": 0.6112229750822679,
-        "difficulty": -1099,
         "color": "grey"
       },
       "abc408_b": {
@@ -37504,15 +37461,6 @@
         "variance": 0.44539775179420615,
         "difficulty": 331,
         "color": "grey"
-      },
-      "abc436_f": {
-        "name": "Starry Landscape Photo",
-        "point": 500.0,
-        "solver_count": 3153,
-        "is_experimental": false,
-        "variance": 0.38587316199432814,
-        "difficulty": 1336,
-        "color": "cyan"
       },
       "abc463_e": {
         "name": "Roads and Gates",
@@ -37815,15 +37763,6 @@
         "difficulty": 469,
         "color": "brown"
       },
-      "abc401_b": {
-        "name": "Unauthorized",
-        "point": 200.0,
-        "solver_count": 16880,
-        "is_experimental": false,
-        "variance": 0.3537722075693164,
-        "difficulty": -807,
-        "color": "grey"
-      },
       "abc448_a": {
         "name": "chmin",
         "point": 100.0,
@@ -37989,6 +37928,26 @@
         "color": "blue"
       }
     },
+    "adt_easy_20261001_1": {
+      "abc282_a": {
+        "name": "Generalized ABC",
+        "point": 100.0,
+        "solver_count": 14935,
+        "is_experimental": false,
+        "variance": 0.8131341216240543,
+        "difficulty": -1239,
+        "color": "grey"
+      },
+      "abc380_b": {
+        "name": "Hurdle Parsing",
+        "point": 200.0,
+        "solver_count": 14906,
+        "is_experimental": false,
+        "variance": 0.36047200837852195,
+        "difficulty": -683,
+        "color": "grey"
+      }
+    },
     "adt_easy_20261118_2": {
       "abc282_b": {
         "name": "Let's Get a Perfect Score",
@@ -38150,6 +38109,44 @@
         "color": "grey"
       }
     },
+    "adt_all_20261214_1": {
+      "abc283_c": {
+        "name": "Cash Register",
+        "point": 300.0,
+        "solver_count": 12917,
+        "is_experimental": false,
+        "variance": 0.4896979923966817,
+        "difficulty": -207,
+        "color": "grey"
+      },
+      "abc333_d": {
+        "name": "Erase Leaves",
+        "point": 400.0,
+        "solver_count": 8646,
+        "is_experimental": false,
+        "variance": 0.39652774213826086,
+        "difficulty": 704,
+        "color": "brown"
+      },
+      "abc407_e": {
+        "name": "Most Valuable Parentheses",
+        "point": 450.0,
+        "solver_count": 4223,
+        "is_experimental": false,
+        "variance": 0.6111999996096611,
+        "difficulty": 1531,
+        "color": "cyan"
+      },
+      "abc480_f": {
+        "name": "Cake Cutting",
+        "point": 525.0,
+        "solver_count": 1565,
+        "is_experimental": false,
+        "variance": 0.33076765614922204,
+        "difficulty": 1840,
+        "color": "blue"
+      }
+    },
     "adt_medium_20240423_3": {
       "abc283_d": {
         "name": "Scope",
@@ -38288,6 +38285,51 @@
         "variance": 0.26885385030001197,
         "difficulty": 2045,
         "color": "yellow"
+      }
+    },
+    "adt_easy_20261214_2": {
+      "abc285_b": {
+        "name": "Longest Uncommon Prefix",
+        "point": 200.0,
+        "solver_count": 11263,
+        "is_experimental": false,
+        "variance": 0.3680222062839597,
+        "difficulty": -123,
+        "color": "grey"
+      },
+      "abc299_a": {
+        "name": "Treasure Chest",
+        "point": 100.0,
+        "solver_count": 13335,
+        "is_experimental": false,
+        "variance": 0.6335042153514802
+      },
+      "abc300_a": {
+        "name": "N-choice question",
+        "point": 100.0,
+        "solver_count": 17737,
+        "is_experimental": false,
+        "variance": 0.3861652627688153,
+        "difficulty": -1147,
+        "color": "grey"
+      },
+      "abc322_c": {
+        "name": "Festival",
+        "point": 300.0,
+        "solver_count": 17114,
+        "is_experimental": false,
+        "variance": 0.7466076803352406,
+        "difficulty": -56,
+        "color": "grey"
+      },
+      "abc439_b": {
+        "name": "Happy Number",
+        "point": 200.0,
+        "solver_count": 11947,
+        "is_experimental": false,
+        "variance": 0.48456690298130745,
+        "difficulty": -469,
+        "color": "grey"
       }
     },
     "adt_easy_20260901_2": {
@@ -39199,44 +39241,6 @@
         "color": "yellow"
       }
     },
-    "adt_easy_20261009_2": {
-      "abc300_a": {
-        "name": "N-choice question",
-        "point": 100.0,
-        "solver_count": 17737,
-        "is_experimental": false,
-        "variance": 0.3861652627688153,
-        "difficulty": -1147,
-        "color": "grey"
-      },
-      "abc301_b": {
-        "name": " Fill the Gaps",
-        "point": 200.0,
-        "solver_count": 13872,
-        "is_experimental": false,
-        "variance": 0.4130363506331594,
-        "difficulty": -314,
-        "color": "grey"
-      },
-      "abc320_a": {
-        "name": "Leyland Number",
-        "point": 100.0,
-        "solver_count": 20755,
-        "is_experimental": false,
-        "variance": 1.4310122546617832,
-        "difficulty": -1061,
-        "color": "grey"
-      },
-      "abc466_b": {
-        "name": "Representative Balls",
-        "point": 200.0,
-        "solver_count": 13215,
-        "is_experimental": false,
-        "variance": 0.4858771671499438,
-        "difficulty": -552,
-        "color": "grey"
-      }
-    },
     "adt_easy_20261117_1": {
       "abc300_b": {
         "name": "Same Map in the RPG World",
@@ -39293,6 +39297,35 @@
         "variance": 0.2535960806807652,
         "difficulty": 534,
         "color": "brown"
+      }
+    },
+    "adt_easy_20261009_2": {
+      "abc301_b": {
+        "name": " Fill the Gaps",
+        "point": 200.0,
+        "solver_count": 13872,
+        "is_experimental": false,
+        "variance": 0.4130363506331594,
+        "difficulty": -314,
+        "color": "grey"
+      },
+      "abc320_a": {
+        "name": "Leyland Number",
+        "point": 100.0,
+        "solver_count": 20755,
+        "is_experimental": false,
+        "variance": 1.4310122546617832,
+        "difficulty": -1061,
+        "color": "grey"
+      },
+      "abc466_b": {
+        "name": "Representative Balls",
+        "point": 200.0,
+        "solver_count": 13215,
+        "is_experimental": false,
+        "variance": 0.4858771671499438,
+        "difficulty": -552,
+        "color": "grey"
       }
     },
     "adt_all_20261029_2": {
@@ -41041,17 +41074,6 @@
         "variance": 1.2950853136748783,
         "difficulty": -1184,
         "color": "grey"
-      }
-    },
-    "adt_medium_20240314_3": {
-      "abc333_d": {
-        "name": "Erase Leaves",
-        "point": 400.0,
-        "solver_count": 8646,
-        "is_experimental": false,
-        "variance": 0.39652774213826086,
-        "difficulty": 704,
-        "color": "brown"
       }
     },
     "adt_all_20260714_1": {
@@ -43446,17 +43468,6 @@
         "color": "cyan"
       }
     },
-    "adt_all_20260428_1": {
-      "abc406_d": {
-        "name": "Garbage Removal",
-        "point": 400.0,
-        "solver_count": 7839,
-        "is_experimental": false,
-        "variance": 0.5084530881643639,
-        "difficulty": 694,
-        "color": "brown"
-      }
-    },
     "adt_all_20251104_3": {
       "abc406_e": {
         "name": "Popcount Sum 3",
@@ -44098,17 +44109,6 @@
         "variance": 0.44230123875686456,
         "difficulty": 1226,
         "color": "cyan"
-      }
-    },
-    "adt_easy_20260212_1": {
-      "abc439_b": {
-        "name": "Happy Number",
-        "point": 200.0,
-        "solver_count": 11947,
-        "is_experimental": false,
-        "variance": 0.48456690298130745,
-        "difficulty": -469,
-        "color": "grey"
       }
     },
     "adt_all_20260928_2": {
@@ -51738,6 +51738,33 @@
       },
       "awc0220_e": {
         "name": "Reversing Cards in Groups of Four",
+        "point": null,
+        "solver_count": null
+      }
+    },
+    "awc0221": {
+      "awc0221_a": {
+        "name": "Little Sister's Cipher",
+        "point": null,
+        "solver_count": null
+      },
+      "awc0221_b": {
+        "name": "Germination Rate of Two Groups Combined",
+        "point": null,
+        "solver_count": null
+      },
+      "awc0221_c": {
+        "name": "Completing All Books",
+        "point": null,
+        "solver_count": null
+      },
+      "awc0221_d": {
+        "name": "Two-Stage Amplifier of Cubic Gain",
+        "point": null,
+        "solver_count": null
+      },
+      "awc0221_e": {
+        "name": "Organizing the Playlist",
         "point": null,
         "solver_count": null
       }
