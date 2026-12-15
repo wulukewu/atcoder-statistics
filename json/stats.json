@@ -30031,7 +30031,7 @@
         "color": "grey"
       }
     },
-    "adt_easy_20261103_2": {
+    "adt_easy_20261215_1": {
       "abc216_a": {
         "name": "Signed Difficulty",
         "point": 100.0,
@@ -30041,41 +30041,41 @@
         "difficulty": -860,
         "color": "grey"
       },
-      "abc343_b": {
-        "name": "Adjacency Matrix",
-        "point": 150.0,
-        "solver_count": 17292,
-        "is_experimental": false,
-        "variance": 0.4831145446312294,
-        "difficulty": -411,
-        "color": "grey"
-      },
-      "abc363_b": {
-        "name": "Japanese Cursed Doll",
-        "point": 200.0,
-        "solver_count": 15968,
-        "is_experimental": false,
-        "variance": 0.3756963673866256,
-        "difficulty": -616,
-        "color": "grey"
-      },
-      "abc404_c": {
-        "name": "Cycle Graph?",
-        "point": 300.0,
-        "solver_count": 10431,
-        "is_experimental": false,
-        "variance": 0.551620962816741,
-        "difficulty": 370,
-        "color": "grey"
-      },
-      "abc442_a": {
-        "name": "Count .",
+      "abc293_a": {
+        "name": "Swap Odd and Even",
         "point": 100.0,
-        "solver_count": 13914,
+        "solver_count": 15439,
         "is_experimental": false,
-        "variance": 1.036600498537623,
-        "difficulty": -1065,
+        "variance": 0.759272059705461,
+        "difficulty": -998,
         "color": "grey"
+      },
+      "abc313_b": {
+        "name": "Who is Saikyo?",
+        "point": 300.0,
+        "solver_count": 12057,
+        "is_experimental": false,
+        "variance": 0.6983932474361061,
+        "difficulty": 147,
+        "color": "grey"
+      },
+      "abc361_b": {
+        "name": "Intersection of Cuboids",
+        "point": 250.0,
+        "solver_count": 11638,
+        "is_experimental": false,
+        "variance": 0.7190039145853684,
+        "difficulty": 283,
+        "color": "grey"
+      },
+      "abc371_c": {
+        "name": "Make Isomorphic",
+        "point": 300.0,
+        "solver_count": 7364,
+        "is_experimental": false,
+        "variance": 0.38535692843881875,
+        "difficulty": 849,
+        "color": "green"
       }
     },
     "adt_easy_20261201_1": {
@@ -30528,15 +30528,6 @@
         "variance": 0.2350602200271925,
         "difficulty": 1753,
         "color": "blue"
-      },
-      "abc252_c": {
-        "name": "Slot Strategy",
-        "point": 300.0,
-        "solver_count": 10032,
-        "is_experimental": false,
-        "variance": 0.2964149152810185,
-        "difficulty": 441,
-        "color": "brown"
       },
       "abc289_d": {
         "name": "Step Up Robot",
@@ -31076,7 +31067,7 @@
         "color": "green"
       }
     },
-    "adt_all_20261009_1": {
+    "adt_all_20261215_1": {
       "abc222_e": {
         "name": "Red and Blue Tree",
         "point": 500.0,
@@ -31086,14 +31077,32 @@
         "difficulty": 1491,
         "color": "cyan"
       },
-      "abc286_f": {
-        "name": "Guess The Number 2",
-        "point": 500.0,
-        "solver_count": 2040,
+      "abc256_c": {
+        "name": "Filling 3x3 array",
+        "point": 300.0,
+        "solver_count": 9245,
         "is_experimental": false,
-        "variance": 0.19086326655308372,
-        "difficulty": 1841,
-        "color": "blue"
+        "variance": 0.27835368671513827,
+        "difficulty": 541,
+        "color": "brown"
+      },
+      "abc353_f": {
+        "name": "Tile Distance",
+        "point": 550.0,
+        "solver_count": 1057,
+        "is_experimental": false,
+        "variance": 0.15039944023634613,
+        "difficulty": 2201,
+        "color": "yellow"
+      },
+      "abc409_d": {
+        "name": "String Rotation",
+        "point": 400.0,
+        "solver_count": 8028,
+        "is_experimental": false,
+        "variance": 0.376564949819654,
+        "difficulty": 772,
+        "color": "brown"
       }
     },
     "adt_all_20261007_1": {
@@ -31298,15 +31307,6 @@
         "is_experimental": false,
         "variance": 0.8353226068804059,
         "difficulty": -1263,
-        "color": "grey"
-      },
-      "abc239_b": {
-        "name": "Integer Division",
-        "point": 200.0,
-        "solver_count": 12998,
-        "is_experimental": false,
-        "variance": 0.8790918866199916,
-        "difficulty": -378,
         "color": "grey"
       },
       "abc426_a": {
@@ -32576,15 +32576,6 @@
         "variance": 0.9859245232949333,
         "difficulty": 479,
         "color": "brown"
-      },
-      "abc372_a": {
-        "name": "delete .",
-        "point": 100.0,
-        "solver_count": 14881,
-        "is_experimental": false,
-        "variance": 1.092521287884907,
-        "difficulty": -1013,
-        "color": "grey"
       }
     },
     "adt_all_20261207_2": {
@@ -33516,6 +33507,89 @@
         "variance": 0.5833540550514551,
         "difficulty": 647,
         "color": "brown"
+      }
+    },
+    "adt_all_20261215_2": {
+      "abc239_b": {
+        "name": "Integer Division",
+        "point": 200.0,
+        "solver_count": 12998,
+        "is_experimental": false,
+        "variance": 0.8790918866199916,
+        "difficulty": -378,
+        "color": "grey"
+      },
+      "abc252_c": {
+        "name": "Slot Strategy",
+        "point": 300.0,
+        "solver_count": 10032,
+        "is_experimental": false,
+        "variance": 0.2964149152810185,
+        "difficulty": 441,
+        "color": "brown"
+      },
+      "abc261_c": {
+        "name": "NewFolder(1)",
+        "point": 300.0,
+        "solver_count": 12554,
+        "is_experimental": false,
+        "variance": 0.46698991948209656,
+        "difficulty": 79,
+        "color": "grey"
+      },
+      "abc323_d": {
+        "name": "Merge Slimes",
+        "point": 425.0,
+        "solver_count": 7923,
+        "is_experimental": false,
+        "variance": 0.5170625552842414,
+        "difficulty": 852,
+        "color": "green"
+      },
+      "abc354_b": {
+        "name": "AtCoder Janken 2",
+        "point": 200.0,
+        "solver_count": 15642,
+        "is_experimental": false,
+        "variance": 0.41549134127631326,
+        "difficulty": -403,
+        "color": "grey"
+      },
+      "abc372_a": {
+        "name": "delete .",
+        "point": 100.0,
+        "solver_count": 14881,
+        "is_experimental": false,
+        "variance": 1.092521287884907,
+        "difficulty": -1013,
+        "color": "grey"
+      },
+      "abc438_f": {
+        "name": "Sum of Mex",
+        "point": 525.0,
+        "solver_count": 1650,
+        "is_experimental": false,
+        "variance": 0.3176731613648588,
+        "difficulty": 1852,
+        "color": "blue"
+      },
+      "abc447_e": {
+        "name": "Divide Graph",
+        "point": 475.0,
+        "solver_count": 5632,
+        "is_experimental": false,
+        "variance": 0.33354499846829816,
+        "difficulty": 955,
+        "color": "green"
+      },
+      "abc467_a": {
+        "name": "Obesity",
+        "point": 100.0,
+        "solver_count": 12942,
+        "is_experimental": false,
+        "variance": 0.9012601868559691,
+        "difficulty": -262,
+        "color": "grey"
       }
     },
     "adt_easy_20261208_2": {
@@ -35573,26 +35647,6 @@
         "color": "grey"
       }
     },
-    "adt_all_20260910_2": {
-      "abc256_c": {
-        "name": "Filling 3x3 array",
-        "point": 300.0,
-        "solver_count": 9245,
-        "is_experimental": false,
-        "variance": 0.27835368671513827,
-        "difficulty": 541,
-        "color": "brown"
-      },
-      "abc356_d": {
-        "name": "Masked Popcount",
-        "point": 400.0,
-        "solver_count": 8008,
-        "is_experimental": false,
-        "variance": 0.5463512260202904,
-        "difficulty": 886,
-        "color": "green"
-      }
-    },
     "adt_medium_20240403_3": {
       "abc256_d": {
         "name": "Union of Interval",
@@ -36049,26 +36103,6 @@
         "is_experimental": false,
         "variance": 1.0604735230572424,
         "difficulty": -1160,
-        "color": "grey"
-      }
-    },
-    "adt_easy_20260907_2": {
-      "abc261_c": {
-        "name": "NewFolder(1)",
-        "point": 300.0,
-        "solver_count": 12554,
-        "is_experimental": false,
-        "variance": 0.46698991948209656,
-        "difficulty": 79,
-        "color": "grey"
-      },
-      "abc406_a": {
-        "name": "Not Acceptable",
-        "point": 100.0,
-        "solver_count": 16217,
-        "is_experimental": false,
-        "variance": 0.847891467694046,
-        "difficulty": -1020,
         "color": "grey"
       }
     },
@@ -37047,15 +37081,6 @@
         "is_experimental": false,
         "variance": 0.647850621932805,
         "difficulty": 245,
-        "color": "grey"
-      },
-      "abc467_a": {
-        "name": "Obesity",
-        "point": 100.0,
-        "solver_count": 12942,
-        "is_experimental": false,
-        "variance": 0.9012601868559691,
-        "difficulty": -262,
         "color": "grey"
       }
     },
@@ -38479,6 +38504,17 @@
         "color": "green"
       }
     },
+    "adt_all_20261009_1": {
+      "abc286_f": {
+        "name": "Guess The Number 2",
+        "point": 500.0,
+        "solver_count": 2040,
+        "is_experimental": false,
+        "variance": 0.19086326655308372,
+        "difficulty": 1841,
+        "color": "blue"
+      }
+    },
     "adt_easy_20260918_1": {
       "abc287_b": {
         "name": "Postal Card",
@@ -38792,17 +38828,6 @@
         "variance": 0.3444970656782727,
         "difficulty": 849,
         "color": "green"
-      }
-    },
-    "adt_easy_20240110_2": {
-      "abc293_a": {
-        "name": "Swap Odd and Even",
-        "point": 100.0,
-        "solver_count": 15439,
-        "is_experimental": false,
-        "variance": 0.759272059705461,
-        "difficulty": -998,
-        "color": "grey"
       }
     },
     "adt_all_20260907_1": {
@@ -40137,35 +40162,6 @@
         "color": "green"
       }
     },
-    "adt_easy_20261023_2": {
-      "abc313_b": {
-        "name": "Who is Saikyo?",
-        "point": 300.0,
-        "solver_count": 12057,
-        "is_experimental": false,
-        "variance": 0.6983932474361061,
-        "difficulty": 147,
-        "color": "grey"
-      },
-      "abc355_a": {
-        "name": "Who Ate the Cake?",
-        "point": 100.0,
-        "solver_count": 17519,
-        "is_experimental": false,
-        "variance": 0.782679570364583,
-        "difficulty": -988,
-        "color": "grey"
-      },
-      "abc444_b": {
-        "name": "Digit Sum",
-        "point": 200.0,
-        "solver_count": 13944,
-        "is_experimental": false,
-        "variance": 0.5198947573782767,
-        "difficulty": -567,
-        "color": "grey"
-      }
-    },
     "adt_all_20260616_1": {
       "abc313_e": {
         "name": "Duplicate",
@@ -40615,17 +40611,6 @@
         "is_experimental": false,
         "variance": 0.2775475642086059,
         "difficulty": 1193,
-        "color": "green"
-      }
-    },
-    "adt_all_20240313_1": {
-      "abc323_d": {
-        "name": "Merge Slimes",
-        "point": 425.0,
-        "solver_count": 7923,
-        "is_experimental": false,
-        "variance": 0.5170625552842414,
-        "difficulty": 852,
         "color": "green"
       }
     },
@@ -41126,15 +41111,6 @@
         "difficulty": 36,
         "color": "grey"
       },
-      "abc409_d": {
-        "name": "String Rotation",
-        "point": 400.0,
-        "solver_count": 8028,
-        "is_experimental": false,
-        "variance": 0.376564949819654,
-        "difficulty": 772,
-        "color": "brown"
-      },
       "abc467_f": {
         "name": "Email Scheduling Optimization",
         "point": 525.0,
@@ -41445,6 +41421,44 @@
         "color": "grey"
       }
     },
+    "adt_easy_20261103_2": {
+      "abc343_b": {
+        "name": "Adjacency Matrix",
+        "point": 150.0,
+        "solver_count": 17292,
+        "is_experimental": false,
+        "variance": 0.4831145446312294,
+        "difficulty": -411,
+        "color": "grey"
+      },
+      "abc363_b": {
+        "name": "Japanese Cursed Doll",
+        "point": 200.0,
+        "solver_count": 15968,
+        "is_experimental": false,
+        "variance": 0.3756963673866256,
+        "difficulty": -616,
+        "color": "grey"
+      },
+      "abc404_c": {
+        "name": "Cycle Graph?",
+        "point": 300.0,
+        "solver_count": 10431,
+        "is_experimental": false,
+        "variance": 0.551620962816741,
+        "difficulty": 370,
+        "color": "grey"
+      },
+      "abc442_a": {
+        "name": "Count .",
+        "point": 100.0,
+        "solver_count": 13914,
+        "is_experimental": false,
+        "variance": 1.036600498537623,
+        "difficulty": -1065,
+        "color": "grey"
+      }
+    },
     "adt_easy_20260616_2": {
       "abc343_c": {
         "name": "343",
@@ -41686,15 +41700,6 @@
         "difficulty": -1088,
         "color": "grey"
       },
-      "abc371_c": {
-        "name": "Make Isomorphic",
-        "point": 300.0,
-        "solver_count": 7364,
-        "is_experimental": false,
-        "variance": 0.38535692843881875,
-        "difficulty": 849,
-        "color": "green"
-      },
       "abc418_b": {
         "name": "You're a teapot",
         "point": 200.0,
@@ -41882,26 +41887,6 @@
         "color": "green"
       }
     },
-    "adt_all_20260708_2": {
-      "abc353_f": {
-        "name": "Tile Distance",
-        "point": 550.0,
-        "solver_count": 1057,
-        "is_experimental": false,
-        "variance": 0.15039944023634613,
-        "difficulty": 2201,
-        "color": "yellow"
-      },
-      "abc379_e": {
-        "name": "Sum of All Substrings",
-        "point": 475.0,
-        "solver_count": 4819,
-        "is_experimental": false,
-        "variance": 0.36435201257083566,
-        "difficulty": 1246,
-        "color": "cyan"
-      }
-    },
     "adt_easy_20260710_1": {
       "abc354_a": {
         "name": "Exponential Plant",
@@ -41922,17 +41907,6 @@
         "color": "grey"
       }
     },
-    "adt_easy_20260813_1": {
-      "abc354_b": {
-        "name": "AtCoder Janken 2",
-        "point": 200.0,
-        "solver_count": 15642,
-        "is_experimental": false,
-        "variance": 0.41549134127631326,
-        "difficulty": -403,
-        "color": "grey"
-      }
-    },
     "adt_medium_20240828_3": {
       "abc354_c": {
         "name": "AtCoder Magics",
@@ -41942,6 +41916,26 @@
         "variance": 0.41547622661853084,
         "difficulty": 441,
         "color": "brown"
+      }
+    },
+    "adt_easy_20261023_2": {
+      "abc355_a": {
+        "name": "Who Ate the Cake?",
+        "point": 100.0,
+        "solver_count": 17519,
+        "is_experimental": false,
+        "variance": 0.782679570364583,
+        "difficulty": -988,
+        "color": "grey"
+      },
+      "abc444_b": {
+        "name": "Digit Sum",
+        "point": 200.0,
+        "solver_count": 13944,
+        "is_experimental": false,
+        "variance": 0.5198947573782767,
+        "difficulty": -567,
+        "color": "grey"
       }
     },
     "adt_easy_20260811_1": {
@@ -41977,6 +41971,17 @@
         "color": "blue"
       }
     },
+    "adt_all_20260910_2": {
+      "abc356_d": {
+        "name": "Masked Popcount",
+        "point": 400.0,
+        "solver_count": 8008,
+        "is_experimental": false,
+        "variance": 0.5463512260202904,
+        "difficulty": 886,
+        "color": "green"
+      }
+    },
     "adt_all_20261104_2": {
       "abc356_e": {
         "name": "Max/Min",
@@ -42004,15 +42009,6 @@
         "variance": 0.5541230885418419,
         "difficulty": 446,
         "color": "brown"
-      },
-      "abc438_f": {
-        "name": "Sum of Mex",
-        "point": 525.0,
-        "solver_count": 1650,
-        "is_experimental": false,
-        "variance": 0.3176731613648588,
-        "difficulty": 1852,
-        "color": "blue"
       }
     },
     "adt_hard_20241017_3": {
@@ -42118,26 +42114,6 @@
         "is_experimental": false,
         "variance": 0.2749338375833059,
         "difficulty": 32,
-        "color": "grey"
-      }
-    },
-    "adt_easy_20260925_1": {
-      "abc361_b": {
-        "name": "Intersection of Cuboids",
-        "point": 250.0,
-        "solver_count": 11638,
-        "is_experimental": false,
-        "variance": 0.7190039145853684,
-        "difficulty": 283,
-        "color": "grey"
-      },
-      "abc440_b": {
-        "name": "Trifecta",
-        "point": 200.0,
-        "solver_count": 14179,
-        "is_experimental": false,
-        "variance": 0.46984455003268183,
-        "difficulty": -675,
         "color": "grey"
       }
     },
@@ -42764,6 +42740,17 @@
         "is_experimental": false,
         "variance": 0.42981985190627336,
         "difficulty": 1209,
+        "color": "cyan"
+      }
+    },
+    "adt_all_20260708_2": {
+      "abc379_e": {
+        "name": "Sum of All Substrings",
+        "point": 475.0,
+        "solver_count": 4819,
+        "is_experimental": false,
+        "variance": 0.36435201257083566,
+        "difficulty": 1246,
         "color": "cyan"
       }
     },
@@ -43468,6 +43455,17 @@
         "color": "cyan"
       }
     },
+    "adt_easy_20260907_2": {
+      "abc406_a": {
+        "name": "Not Acceptable",
+        "point": 100.0,
+        "solver_count": 16217,
+        "is_experimental": false,
+        "variance": 0.847891467694046,
+        "difficulty": -1020,
+        "color": "grey"
+      }
+    },
     "adt_all_20251104_3": {
       "abc406_e": {
         "name": "Popcount Sum 3",
@@ -44111,6 +44109,17 @@
         "color": "cyan"
       }
     },
+    "adt_easy_20260925_1": {
+      "abc440_b": {
+        "name": "Trifecta",
+        "point": 200.0,
+        "solver_count": 14179,
+        "is_experimental": false,
+        "variance": 0.46984455003268183,
+        "difficulty": -675,
+        "color": "grey"
+      }
+    },
     "adt_all_20260928_2": {
       "abc442_d": {
         "name": "Swap and Range Sum",
@@ -44186,16 +44195,18 @@
         "color": "grey"
       }
     },
-    "adt_all_20261103_1": {
-      "abc447_e": {
-        "name": "Divide Graph",
-        "point": 475.0,
-        "solver_count": 5632,
+    "adt_all_20260618_2": {
+      "abc448_e": {
+        "name": "Simple Division",
+        "point": 450.0,
+        "solver_count": 3567,
         "is_experimental": false,
-        "variance": 0.33354499846829816,
-        "difficulty": 955,
-        "color": "green"
-      },
+        "variance": 0.42962345161698157,
+        "difficulty": 1359,
+        "color": "cyan"
+      }
+    },
+    "adt_all_20261103_1": {
       "abc451_f": {
         "name": "Make Bipartite 3",
         "point": 500.0,
@@ -44213,17 +44224,6 @@
         "variance": 0.4786337394609074,
         "difficulty": 928,
         "color": "green"
-      }
-    },
-    "adt_all_20260618_2": {
-      "abc448_e": {
-        "name": "Simple Division",
-        "point": 450.0,
-        "solver_count": 3567,
-        "is_experimental": false,
-        "variance": 0.42962345161698157,
-        "difficulty": 1359,
-        "color": "cyan"
       }
     },
     "adt_easy_20261007_1": {
@@ -51765,6 +51765,33 @@
       },
       "awc0221_e": {
         "name": "Organizing the Playlist",
+        "point": null,
+        "solver_count": null
+      }
+    },
+    "awc0222": {
+      "awc0222_a": {
+        "name": "The Outcome of the Match",
+        "point": null,
+        "solver_count": null
+      },
+      "awc0222_b": {
+        "name": "Amount of Ice Touching the Sea",
+        "point": null,
+        "solver_count": null
+      },
+      "awc0222_c": {
+        "name": "Sum of Pairs",
+        "point": null,
+        "solver_count": null
+      },
+      "awc0222_d": {
+        "name": "Trios with One Win and One Loss",
+        "point": null,
+        "solver_count": null
+      },
+      "awc0222_e": {
+        "name": "Cargo Crossing the Divider",
         "point": null,
         "solver_count": null
       }
