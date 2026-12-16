@@ -13283,15 +13283,6 @@
       }
     },
     "abc459": {
-      "abc459_c": {
-        "name": "Drop Blocks",
-        "point": 300.0,
-        "solver_count": 8837,
-        "is_experimental": false,
-        "variance": 0.44240726024479143,
-        "difficulty": 659,
-        "color": "brown"
-      },
       "abc459_d": {
         "name": "Adjacent Distinct String",
         "point": 400.0,
@@ -13434,15 +13425,6 @@
       }
     },
     "abc465": {
-      "abc465_f": {
-        "name": "Sjeltzer?",
-        "point": 525.0,
-        "solver_count": 1897,
-        "is_experimental": false,
-        "variance": 0.2720342941154988,
-        "difficulty": 1754,
-        "color": "blue"
-      },
       "abc465_g": {
         "name": "Sum of Mex of Mod of Linear",
         "point": 625.0,
@@ -29609,7 +29591,7 @@
         "color": "yellow"
       }
     },
-    "adt_all_20260625_1": {
+    "adt_all_20261216_1": {
       "abc213_e": {
         "name": "Stronger Takahashi",
         "point": 500.0,
@@ -29619,14 +29601,32 @@
         "difficulty": 1423,
         "color": "cyan"
       },
-      "abc270_f": {
-        "name": "Transportation",
-        "point": 500.0,
-        "solver_count": 2917,
+      "abc270_d": {
+        "name": "Stones",
+        "point": 400.0,
+        "solver_count": 6187,
         "is_experimental": false,
-        "variance": 0.26624176494965124,
-        "difficulty": 1834,
-        "color": "blue"
+        "variance": 0.4441461916231412,
+        "difficulty": 1300,
+        "color": "cyan"
+      },
+      "abc440_f": {
+        "name": "Egoism",
+        "point": 550.0,
+        "solver_count": 1049,
+        "is_experimental": false,
+        "variance": 0.19697128081126872,
+        "difficulty": 2108,
+        "color": "yellow"
+      },
+      "abc459_c": {
+        "name": "Drop Blocks",
+        "point": 300.0,
+        "solver_count": 8837,
+        "is_experimental": false,
+        "variance": 0.44240726024479143,
+        "difficulty": 659,
+        "color": "brown"
       }
     },
     "adt_all_20260907_2": {
@@ -31190,15 +31190,6 @@
         "variance": 0.5025583483203595,
         "difficulty": 186,
         "color": "grey"
-      },
-      "abc410_a": {
-        "name": "G1",
-        "point": 100.0,
-        "solver_count": 16099,
-        "is_experimental": false,
-        "variance": 0.8267669524227759,
-        "difficulty": -992,
-        "color": "grey"
       }
     },
     "adt_all_20260930_2": {
@@ -31903,7 +31894,7 @@
         "color": "grey"
       }
     },
-    "adt_medium_20231121_2": {
+    "adt_all_20261216_2": {
       "abc227_c": {
         "name": "ABC conjecture",
         "point": 300.0,
@@ -31912,6 +31903,33 @@
         "variance": 0.5026428994920553,
         "difficulty": 692,
         "color": "brown"
+      },
+      "abc244_e": {
+        "name": "King Bombee",
+        "point": 500.0,
+        "solver_count": 5182,
+        "is_experimental": false,
+        "variance": 0.29048227263574755,
+        "difficulty": 1125,
+        "color": "green"
+      },
+      "abc355_d": {
+        "name": "Intersecting Intervals",
+        "point": 400.0,
+        "solver_count": 8928,
+        "is_experimental": false,
+        "variance": 0.5829026512989369,
+        "difficulty": 735,
+        "color": "brown"
+      },
+      "abc465_f": {
+        "name": "Sjeltzer?",
+        "point": 525.0,
+        "solver_count": 1897,
+        "is_experimental": false,
+        "variance": 0.2720342941154988,
+        "difficulty": 1754,
+        "color": "blue"
       }
     },
     "adt_hard_20240326_2": {
@@ -32840,7 +32858,7 @@
         "color": "grey"
       }
     },
-    "adt_easy_20260916_2": {
+    "adt_easy_20261216_1": {
       "abc234_b": {
         "name": "Longest Segment",
         "point": 200.0,
@@ -32850,31 +32868,40 @@
         "difficulty": -464,
         "color": "grey"
       },
-      "abc273_b": {
-        "name": "Broken Rounding",
-        "point": 200.0,
-        "solver_count": 10307,
-        "is_experimental": false,
-        "variance": 0.4520005644317056,
-        "difficulty": 77,
-        "color": "grey"
-      },
-      "abc337_a": {
-        "name": "Scoreboard",
-        "point": 100.0,
-        "solver_count": 18011,
-        "is_experimental": false,
-        "variance": 0.7952438684040732,
-        "difficulty": -923,
-        "color": "grey"
-      },
-      "abc461_c": {
-        "name": "Variety",
+      "abc318_c": {
+        "name": "Blue Spring",
         "point": 300.0,
-        "solver_count": 10835,
+        "solver_count": 12324,
         "is_experimental": false,
-        "variance": 0.4029172088283752,
-        "difficulty": 325,
+        "variance": 0.3800718354735571,
+        "difficulty": 400,
+        "color": "brown"
+      },
+      "abc375_a": {
+        "name": "Seats",
+        "point": 100.0,
+        "solver_count": 15935,
+        "is_experimental": false,
+        "variance": 0.8796247308355963,
+        "difficulty": -789,
+        "color": "grey"
+      },
+      "abc382_b": {
+        "name": "Daily Cookie 2",
+        "point": 200.0,
+        "solver_count": 13627,
+        "is_experimental": false,
+        "variance": 0.4104239912452626,
+        "difficulty": -732,
+        "color": "grey"
+      },
+      "abc410_a": {
+        "name": "G1",
+        "point": 100.0,
+        "solver_count": 16099,
+        "is_experimental": false,
+        "variance": 0.8267669524227759,
+        "difficulty": -992,
         "color": "grey"
       }
     },
@@ -33746,15 +33773,6 @@
         "variance": 0.5895405399032038,
         "difficulty": -819,
         "color": "grey"
-      },
-      "abc281_a": {
-        "name": "Count Down",
-        "point": 100.0,
-        "solver_count": 17735,
-        "is_experimental": false,
-        "variance": 1.092418269499015,
-        "difficulty": -1303,
-        "color": "grey"
       }
     },
     "adt_easy_20261201_2": {
@@ -34277,26 +34295,6 @@
         "variance": 0.44899057530203207,
         "difficulty": 927,
         "color": "green"
-      }
-    },
-    "adt_all_20261110_1": {
-      "abc244_e": {
-        "name": "King Bombee",
-        "point": 500.0,
-        "solver_count": 5182,
-        "is_experimental": false,
-        "variance": 0.29048227263574755,
-        "difficulty": 1125,
-        "color": "green"
-      },
-      "abc373_c": {
-        "name": "Max Ai+Bj",
-        "point": 250.0,
-        "solver_count": 15589,
-        "is_experimental": false,
-        "variance": 0.6087839480956557,
-        "difficulty": -269,
-        "color": "grey"
       }
     },
     "adt_easy_20261021_1": {
@@ -36537,15 +36535,6 @@
         "difficulty": -1129,
         "color": "grey"
       },
-      "abc382_b": {
-        "name": "Daily Cookie 2",
-        "point": 200.0,
-        "solver_count": 13627,
-        "is_experimental": false,
-        "variance": 0.4104239912452626,
-        "difficulty": -732,
-        "color": "grey"
-      },
       "abc389_b": {
         "name": "tcaF",
         "point": 150.0,
@@ -37042,17 +37031,6 @@
         "color": "cyan"
       }
     },
-    "adt_medium_20240321_3": {
-      "abc270_d": {
-        "name": "Stones",
-        "point": 400.0,
-        "solver_count": 6187,
-        "is_experimental": false,
-        "variance": 0.4441461916231412,
-        "difficulty": 1300,
-        "color": "cyan"
-      }
-    },
     "adt_all_20231227_1": {
       "abc270_e": {
         "name": "Apple Baskets on Circle",
@@ -37062,6 +37040,17 @@
         "variance": 0.41414525264629737,
         "difficulty": 1211,
         "color": "cyan"
+      }
+    },
+    "adt_all_20260625_1": {
+      "abc270_f": {
+        "name": "Transportation",
+        "point": 500.0,
+        "solver_count": 2917,
+        "is_experimental": false,
+        "variance": 0.26624176494965124,
+        "difficulty": 1834,
+        "color": "blue"
       }
     },
     "adt_easy_20261109_1": {
@@ -37285,6 +37274,35 @@
         "variance": 0.5314917735660583,
         "difficulty": 1006,
         "color": "green"
+      }
+    },
+    "adt_easy_20260916_2": {
+      "abc273_b": {
+        "name": "Broken Rounding",
+        "point": 200.0,
+        "solver_count": 10307,
+        "is_experimental": false,
+        "variance": 0.4520005644317056,
+        "difficulty": 77,
+        "color": "grey"
+      },
+      "abc337_a": {
+        "name": "Scoreboard",
+        "point": 100.0,
+        "solver_count": 18011,
+        "is_experimental": false,
+        "variance": 0.7952438684040732,
+        "difficulty": -923,
+        "color": "grey"
+      },
+      "abc461_c": {
+        "name": "Variety",
+        "point": 300.0,
+        "solver_count": 10835,
+        "is_experimental": false,
+        "variance": 0.4029172088283752,
+        "difficulty": 325,
+        "color": "grey"
       }
     },
     "adt_all_20261103_2": {
@@ -37917,6 +37935,53 @@
         "is_experimental": false,
         "variance": 0.42933885741358013,
         "difficulty": 67,
+        "color": "grey"
+      }
+    },
+    "adt_easy_20261216_2": {
+      "abc281_a": {
+        "name": "Count Down",
+        "point": 100.0,
+        "solver_count": 17735,
+        "is_experimental": false,
+        "variance": 1.092418269499015,
+        "difficulty": -1303,
+        "color": "grey"
+      },
+      "abc378_b": {
+        "name": "Garbage Collection",
+        "point": 200.0,
+        "solver_count": 11791,
+        "is_experimental": false,
+        "variance": 0.3636679636155993,
+        "difficulty": -90,
+        "color": "grey"
+      },
+      "abc399_a": {
+        "name": "Hamming Distance",
+        "point": 100.0,
+        "solver_count": 17111,
+        "is_experimental": false,
+        "variance": 0.918445232153571,
+        "difficulty": -1129,
+        "color": "grey"
+      },
+      "abc405_c": {
+        "name": "Sum of Product",
+        "point": 300.0,
+        "solver_count": 14746,
+        "is_experimental": false,
+        "variance": 0.626372308374204,
+        "difficulty": -146,
+        "color": "grey"
+      },
+      "abc426_b": {
+        "name": "The Odd One Out",
+        "point": 200.0,
+        "solver_count": 14183,
+        "is_experimental": false,
+        "variance": 0.5564969924742912,
+        "difficulty": -703,
         "color": "grey"
       }
     },
@@ -40342,26 +40407,6 @@
         "color": "grey"
       }
     },
-    "adt_easy_20261016_2": {
-      "abc318_c": {
-        "name": "Blue Spring",
-        "point": 300.0,
-        "solver_count": 12324,
-        "is_experimental": false,
-        "variance": 0.3800718354735571,
-        "difficulty": 400,
-        "color": "brown"
-      },
-      "abc453_b": {
-        "name": "Sensor Data Logging",
-        "point": 200.0,
-        "solver_count": 13695,
-        "is_experimental": false,
-        "variance": 0.4317653250293346,
-        "difficulty": -442,
-        "color": "grey"
-      }
-    },
     "adt_medium_20240305_3": {
       "abc318_d": {
         "name": "General Weighted Max Matching",
@@ -40691,15 +40736,6 @@
         "is_experimental": false,
         "variance": 0.4972070681378736,
         "difficulty": -503,
-        "color": "grey"
-      },
-      "abc375_a": {
-        "name": "Seats",
-        "point": 100.0,
-        "solver_count": 15935,
-        "is_experimental": false,
-        "variance": 0.8796247308355963,
-        "difficulty": -789,
         "color": "grey"
       }
     },
@@ -41532,15 +41568,6 @@
         "variance": 0.2777792282824363,
         "difficulty": 2157,
         "color": "yellow"
-      },
-      "abc355_d": {
-        "name": "Intersecting Intervals",
-        "point": 400.0,
-        "solver_count": 8928,
-        "is_experimental": false,
-        "variance": 0.5829026512989369,
-        "difficulty": 735,
-        "color": "brown"
       }
     },
     "adt_easy_20261120_2": {
@@ -41657,15 +41684,6 @@
         "variance": 0.4030106111052552,
         "difficulty": 1484,
         "color": "cyan"
-      },
-      "abc440_f": {
-        "name": "Egoism",
-        "point": 550.0,
-        "solver_count": 1049,
-        "is_experimental": false,
-        "variance": 0.19697128081126872,
-        "difficulty": 2108,
-        "color": "yellow"
       }
     },
     "adt_hard_20240619_2": {
@@ -42484,6 +42502,17 @@
         "color": "blue"
       }
     },
+    "adt_all_20261110_1": {
+      "abc373_c": {
+        "name": "Max Ai+Bj",
+        "point": 250.0,
+        "solver_count": 15589,
+        "is_experimental": false,
+        "variance": 0.6087839480956557,
+        "difficulty": -269,
+        "color": "grey"
+      }
+    },
     "adt_all_20260807_2": {
       "abc373_d": {
         "name": "Hidden Weights",
@@ -42641,17 +42670,6 @@
         "color": "yellow"
       }
     },
-    "adt_easy_20250213_1": {
-      "abc378_b": {
-        "name": "Garbage Collection",
-        "point": 200.0,
-        "solver_count": 11791,
-        "is_experimental": false,
-        "variance": 0.3636679636155993,
-        "difficulty": -90,
-        "color": "grey"
-      }
-    },
     "adt_medium_20250304_2": {
       "abc378_c": {
         "name": "Repeating",
@@ -42784,15 +42802,6 @@
         "is_experimental": false,
         "variance": 0.6248398495150594,
         "difficulty": -622,
-        "color": "grey"
-      },
-      "abc426_b": {
-        "name": "The Odd One Out",
-        "point": 200.0,
-        "solver_count": 14183,
-        "is_experimental": false,
-        "variance": 0.5564969924742912,
-        "difficulty": -703,
         "color": "grey"
       },
       "abc468_a": {
@@ -43227,26 +43236,6 @@
         "variance": 0.49831275569707256,
         "difficulty": 1033,
         "color": "green"
-      }
-    },
-    "adt_easy_20261005_2": {
-      "abc399_a": {
-        "name": "Hamming Distance",
-        "point": 100.0,
-        "solver_count": 17111,
-        "is_experimental": false,
-        "variance": 0.918445232153571,
-        "difficulty": -1129,
-        "color": "grey"
-      },
-      "abc405_c": {
-        "name": "Sum of Product",
-        "point": 300.0,
-        "solver_count": 14746,
-        "is_experimental": false,
-        "variance": 0.626372308374204,
-        "difficulty": -146,
-        "color": "grey"
       }
     },
     "adt_all_20250611_2": {
@@ -44224,6 +44213,17 @@
         "variance": 0.4786337394609074,
         "difficulty": 928,
         "color": "green"
+      }
+    },
+    "adt_easy_20261016_2": {
+      "abc453_b": {
+        "name": "Sensor Data Logging",
+        "point": 200.0,
+        "solver_count": 13695,
+        "is_experimental": false,
+        "variance": 0.4317653250293346,
+        "difficulty": -442,
+        "color": "grey"
       }
     },
     "adt_easy_20261007_1": {
@@ -51792,6 +51792,33 @@
       },
       "awc0222_e": {
         "name": "Cargo Crossing the Divider",
+        "point": null,
+        "solver_count": null
+      }
+    },
+    "awc0223": {
+      "awc0223_a": {
+        "name": "Ramen Spiciness",
+        "point": null,
+        "solver_count": null
+      },
+      "awc0223_b": {
+        "name": "Number of Heater Activations",
+        "point": null,
+        "solver_count": null
+      },
+      "awc0223_c": {
+        "name": "Exam Preparation",
+        "point": null,
+        "solver_count": null
+      },
+      "awc0223_d": {
+        "name": "Marks on a Flipping Number Line",
+        "point": null,
+        "solver_count": null
+      },
+      "awc0223_e": {
+        "name": "Intersection of Right-Angled Wiring",
         "point": null,
         "solver_count": null
       }
