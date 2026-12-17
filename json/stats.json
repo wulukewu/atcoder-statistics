@@ -13501,15 +13501,6 @@
         "difficulty": 1038,
         "color": "green"
       },
-      "abc468_f": {
-        "name": "Chmax",
-        "point": 500.0,
-        "solver_count": 2438,
-        "is_experimental": false,
-        "variance": 0.41343295645473244,
-        "difficulty": 1693,
-        "color": "blue"
-      },
       "abc468_g": {
         "name": "Restricted Permutation",
         "point": 550.0,
@@ -29323,15 +29314,6 @@
         "variance": 0.3820219611703226,
         "difficulty": -380,
         "color": "grey"
-      },
-      "abc443_a": {
-        "name": "Append s",
-        "point": 100.0,
-        "solver_count": 14480,
-        "is_experimental": false,
-        "variance": 1.4965588814395265,
-        "difficulty": -1139,
-        "color": "grey"
       }
     },
     "adt_all_20260715_1": {
@@ -32633,7 +32615,7 @@
         "color": "brown"
       }
     },
-    "adt_medium_20240103_2": {
+    "adt_all_20261217_1": {
       "abc232_d": {
         "name": "Weak Takahashi",
         "point": 400.0,
@@ -32642,6 +32624,33 @@
         "variance": 0.4545178205368592,
         "difficulty": 539,
         "color": "brown"
+      },
+      "abc242_e": {
+        "name": "(∀x∀)",
+        "point": 500.0,
+        "solver_count": 4663,
+        "is_experimental": false,
+        "variance": 0.30099424882709497,
+        "difficulty": 1365,
+        "color": "cyan"
+      },
+      "abc398_c": {
+        "name": "Uniqueness",
+        "point": 300.0,
+        "solver_count": 13159,
+        "is_experimental": false,
+        "variance": 0.5680028882597014,
+        "difficulty": -70,
+        "color": "grey"
+      },
+      "abc468_f": {
+        "name": "Chmax",
+        "point": 500.0,
+        "solver_count": 2438,
+        "is_experimental": false,
+        "variance": 0.41343295645473244,
+        "difficulty": 1693,
+        "color": "blue"
       }
     },
     "adt_all_20261120_1": {
@@ -33928,15 +33937,6 @@
         "difficulty": -1113,
         "color": "grey"
       },
-      "abc417_a": {
-        "name": "A Substring",
-        "point": 100.0,
-        "solver_count": 15329,
-        "is_experimental": false,
-        "variance": 0.8718681640335455,
-        "difficulty": -918,
-        "color": "grey"
-      },
       "abc467_c": {
         "name": "Adjacent Sums (easy)",
         "point": 300.0,
@@ -34062,17 +34062,6 @@
         "is_experimental": false,
         "variance": 0.44794360481391526,
         "difficulty": 1295,
-        "color": "cyan"
-      }
-    },
-    "adt_all_20260624_2": {
-      "abc242_e": {
-        "name": "(∀x∀)",
-        "point": 500.0,
-        "solver_count": 4663,
-        "is_experimental": false,
-        "variance": 0.30099424882709497,
-        "difficulty": 1365,
         "color": "cyan"
       }
     },
@@ -34332,15 +34321,6 @@
         "is_experimental": false,
         "variance": 0.8380419454893493,
         "difficulty": -968,
-        "color": "grey"
-      },
-      "abc472_c": {
-        "name": "On a Diet",
-        "point": 300.0,
-        "solver_count": 11163,
-        "is_experimental": false,
-        "variance": 0.3858864523713115,
-        "difficulty": 87,
         "color": "grey"
       }
     },
@@ -35043,15 +35023,6 @@
         "variance": 0.27236812024650287,
         "difficulty": 1165,
         "color": "green"
-      },
-      "abc398_c": {
-        "name": "Uniqueness",
-        "point": 300.0,
-        "solver_count": 13159,
-        "is_experimental": false,
-        "variance": 0.5680028882597014,
-        "difficulty": -70,
-        "color": "grey"
       }
     },
     "adt_all_20260807_1": {
@@ -35141,7 +35112,7 @@
         "color": "cyan"
       }
     },
-    "adt_easy_20260618_2": {
+    "adt_easy_20261217_2": {
       "abc251_c": {
         "name": "Poem Online Judge",
         "point": 300.0,
@@ -35149,6 +35120,42 @@
         "is_experimental": false,
         "variance": 0.4932048915002733,
         "difficulty": 205,
+        "color": "grey"
+      },
+      "abc311_a": {
+        "name": "First ABC",
+        "point": 100.0,
+        "solver_count": 17664,
+        "is_experimental": false,
+        "variance": 0.9869030103075068,
+        "difficulty": -876,
+        "color": "grey"
+      },
+      "abc371_b": {
+        "name": "Taro",
+        "point": 200.0,
+        "solver_count": 14794,
+        "is_experimental": false,
+        "variance": 0.3157330261933535,
+        "difficulty": -772,
+        "color": "grey"
+      },
+      "abc383_b": {
+        "name": "Humidifier 2",
+        "point": 250.0,
+        "solver_count": 9988,
+        "is_experimental": false,
+        "variance": 0.46475041427470626,
+        "difficulty": 246,
+        "color": "grey"
+      },
+      "abc443_a": {
+        "name": "Append s",
+        "point": 100.0,
+        "solver_count": 14480,
+        "is_experimental": false,
+        "variance": 1.4965588814395265,
+        "difficulty": -1139,
         "color": "grey"
       }
     },
@@ -35538,7 +35545,7 @@
         "color": "blue"
       }
     },
-    "adt_all_20260812_2": {
+    "adt_all_20261217_2": {
       "abc254_e": {
         "name": "Small d and k",
         "point": 500.0,
@@ -35548,13 +35555,31 @@
         "difficulty": 1202,
         "color": "cyan"
       },
-      "abc391_c": {
-        "name": "Pigeonhole Query",
-        "point": 300.0,
-        "solver_count": 12157,
+      "abc401_f": {
+        "name": "Add One Edge 3",
+        "point": 500.0,
+        "solver_count": 2908,
         "is_experimental": false,
-        "variance": 0.41418432406924727,
-        "difficulty": 141,
+        "variance": 0.3429843279813831,
+        "difficulty": 1666,
+        "color": "blue"
+      },
+      "abc467_d": {
+        "name": "Concentric Circles",
+        "point": 425.0,
+        "solver_count": 6163,
+        "is_experimental": false,
+        "variance": 0.4786337394609074,
+        "difficulty": 928,
+        "color": "green"
+      },
+      "abc472_c": {
+        "name": "On a Diet",
+        "point": 300.0,
+        "solver_count": 11163,
+        "is_experimental": false,
+        "variance": 0.3858864523713115,
+        "difficulty": 87,
         "color": "grey"
       }
     },
@@ -39515,15 +39540,6 @@
         "difficulty": -723,
         "color": "grey"
       },
-      "abc323_b": {
-        "name": "Round-Robin Tournament",
-        "point": 200.0,
-        "solver_count": 17195,
-        "is_experimental": false,
-        "variance": 1.134796265735311,
-        "difficulty": -267,
-        "color": "grey"
-      },
       "abc325_c": {
         "name": "Sensors",
         "point": 300.0,
@@ -40087,26 +40103,6 @@
         "color": "grey"
       }
     },
-    "adt_easy_20260921_2": {
-      "abc311_a": {
-        "name": "First ABC",
-        "point": 100.0,
-        "solver_count": 17664,
-        "is_experimental": false,
-        "variance": 0.9869030103075068,
-        "difficulty": -876,
-        "color": "grey"
-      },
-      "abc455_c": {
-        "name": "Vanish",
-        "point": 300.0,
-        "solver_count": 10893,
-        "is_experimental": false,
-        "variance": 0.500138818914551,
-        "difficulty": 143,
-        "color": "grey"
-      }
-    },
     "adt_easy_20261124_1": {
       "abc311_b": {
         "name": "Vacation Together",
@@ -40659,6 +40655,53 @@
         "color": "green"
       }
     },
+    "adt_easy_20261217_1": {
+      "abc323_b": {
+        "name": "Round-Robin Tournament",
+        "point": 200.0,
+        "solver_count": 17195,
+        "is_experimental": false,
+        "variance": 1.134796265735311,
+        "difficulty": -267,
+        "color": "grey"
+      },
+      "abc370_b": {
+        "name": "Binary Alchemy",
+        "point": 200.0,
+        "solver_count": 14066,
+        "is_experimental": false,
+        "variance": 0.43139538810432565,
+        "difficulty": -226,
+        "color": "grey"
+      },
+      "abc371_a": {
+        "name": "Jiro",
+        "point": 150.0,
+        "solver_count": 15022,
+        "is_experimental": false,
+        "variance": 0.39315119371989343,
+        "difficulty": -584,
+        "color": "grey"
+      },
+      "abc417_a": {
+        "name": "A Substring",
+        "point": 100.0,
+        "solver_count": 15329,
+        "is_experimental": false,
+        "variance": 0.8718681640335455,
+        "difficulty": -918,
+        "color": "grey"
+      },
+      "abc421_c": {
+        "name": "Alternated",
+        "point": 350.0,
+        "solver_count": 10452,
+        "is_experimental": false,
+        "variance": 0.6447861804711388,
+        "difficulty": 377,
+        "color": "grey"
+      }
+    },
     "adt_all_20260717_2": {
       "abc324_d": {
         "name": "Square Permutation",
@@ -40696,15 +40739,6 @@
         "is_experimental": false,
         "variance": 0.4397546080504394,
         "difficulty": -678,
-        "color": "grey"
-      },
-      "abc370_b": {
-        "name": "Binary Alchemy",
-        "point": 200.0,
-        "solver_count": 14066,
-        "is_experimental": false,
-        "variance": 0.43139538810432565,
-        "difficulty": -226,
         "color": "grey"
       },
       "abc435_a": {
@@ -42425,28 +42459,6 @@
         "color": "green"
       }
     },
-    "adt_easy_20241029_3": {
-      "abc371_a": {
-        "name": "Jiro",
-        "point": 150.0,
-        "solver_count": 15022,
-        "is_experimental": false,
-        "variance": 0.39315119371989343,
-        "difficulty": -584,
-        "color": "grey"
-      }
-    },
-    "adt_easy_20260710_2": {
-      "abc371_b": {
-        "name": "Taro",
-        "point": 200.0,
-        "solver_count": 14794,
-        "is_experimental": false,
-        "variance": 0.3157330261933535,
-        "difficulty": -772,
-        "color": "grey"
-      }
-    },
     "adt_hard_20241030_2": {
       "abc371_d": {
         "name": "1D Country",
@@ -42742,15 +42754,6 @@
         "difficulty": 1642,
         "color": "blue"
       },
-      "abc421_c": {
-        "name": "Alternated",
-        "point": 350.0,
-        "solver_count": 10452,
-        "is_experimental": false,
-        "variance": 0.6447861804711388,
-        "difficulty": 377,
-        "color": "grey"
-      },
       "abc446_e": {
         "name": "Multiple-Free Sequences",
         "point": 450.0,
@@ -42855,26 +42858,6 @@
         "is_experimental": false,
         "variance": 0.5445984548016288,
         "difficulty": -827,
-        "color": "grey"
-      }
-    },
-    "adt_easy_20260930_1": {
-      "abc383_b": {
-        "name": "Humidifier 2",
-        "point": 250.0,
-        "solver_count": 9988,
-        "is_experimental": false,
-        "variance": 0.46475041427470626,
-        "difficulty": 246,
-        "color": "grey"
-      },
-      "abc465_a": {
-        "name": "Supermajority",
-        "point": 100.0,
-        "solver_count": 13810,
-        "is_experimental": false,
-        "variance": 1.2435587894078763,
-        "difficulty": -995,
         "color": "grey"
       }
     },
@@ -43005,6 +42988,17 @@
         "is_experimental": false,
         "variance": 0.8271749650197995,
         "difficulty": 0,
+        "color": "grey"
+      }
+    },
+    "adt_all_20260812_2": {
+      "abc391_c": {
+        "name": "Pigeonhole Query",
+        "point": 300.0,
+        "solver_count": 12157,
+        "is_experimental": false,
+        "variance": 0.41418432406924727,
+        "difficulty": 141,
         "color": "grey"
       }
     },
@@ -43309,17 +43303,6 @@
         "variance": 0.36805417500729737,
         "difficulty": 1270,
         "color": "cyan"
-      }
-    },
-    "adt_all_20250603_1": {
-      "abc401_f": {
-        "name": "Add One Edge 3",
-        "point": 500.0,
-        "solver_count": 2908,
-        "is_experimental": false,
-        "variance": 0.3429843279813831,
-        "difficulty": 1666,
-        "color": "blue"
       }
     },
     "adt_all_20260626_1": {
@@ -44204,15 +44187,6 @@
         "variance": 0.3821977336061448,
         "difficulty": 1540,
         "color": "cyan"
-      },
-      "abc467_d": {
-        "name": "Concentric Circles",
-        "point": 425.0,
-        "solver_count": 6163,
-        "is_experimental": false,
-        "variance": 0.4786337394609074,
-        "difficulty": 928,
-        "color": "green"
       }
     },
     "adt_easy_20261016_2": {
@@ -44257,6 +44231,17 @@
         "variance": 0.24105086382626256,
         "difficulty": 1627,
         "color": "blue"
+      }
+    },
+    "adt_easy_20260921_2": {
+      "abc455_c": {
+        "name": "Vanish",
+        "point": 300.0,
+        "solver_count": 10893,
+        "is_experimental": false,
+        "variance": 0.500138818914551,
+        "difficulty": 143,
+        "color": "grey"
       }
     },
     "adt_all_20260623_1": {
@@ -44343,6 +44328,17 @@
         "variance": 0.3989668611881256,
         "difficulty": 1566,
         "color": "cyan"
+      }
+    },
+    "adt_easy_20260930_1": {
+      "abc465_a": {
+        "name": "Supermajority",
+        "point": 100.0,
+        "solver_count": 13810,
+        "is_experimental": false,
+        "variance": 1.2435587894078763,
+        "difficulty": -995,
+        "color": "grey"
       }
     },
     "abl": {
