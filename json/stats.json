@@ -13860,15 +13860,6 @@
         "difficulty": 426,
         "color": "brown"
       },
-      "abc478_e": {
-        "name": "lt and le",
-        "point": 475.0,
-        "solver_count": 3272,
-        "is_experimental": false,
-        "variance": 0.3793454040573335,
-        "difficulty": 1376,
-        "color": "cyan"
-      },
       "abc478_f": {
         "name": "Min-First Search",
         "point": 525.0,
@@ -30737,15 +30728,6 @@
         "variance": 0.3371470830391102,
         "difficulty": 1479,
         "color": "cyan"
-      },
-      "abc423_c": {
-        "name": "Lock All Doors ",
-        "point": 300.0,
-        "solver_count": 7772,
-        "is_experimental": false,
-        "variance": 0.46797542057201424,
-        "difficulty": 376,
-        "color": "grey"
       }
     },
     "adt_all_20260721_2": {
@@ -31445,7 +31427,7 @@
         "color": "cyan"
       }
     },
-    "adt_easy_20261112_1": {
+    "adt_easy_20261218_2": {
       "abc225_a": {
         "name": "Distinct Strings",
         "point": 100.0,
@@ -31455,40 +31437,40 @@
         "difficulty": -994,
         "color": "grey"
       },
-      "abc232_b": {
-        "name": "Caesar Cipher",
+      "abc284_b": {
+        "name": "Multi Test Cases",
         "point": 200.0,
-        "solver_count": 11307,
+        "solver_count": 16017,
         "is_experimental": false,
-        "variance": 0.5137363020407206,
-        "difficulty": -234,
+        "variance": 0.4475977329938352,
+        "difficulty": -936,
         "color": "grey"
       },
-      "abc296_c": {
-        "name": "Gap Existence",
+      "abc420_b": {
+        "name": "Most Minority",
+        "point": 200.0,
+        "solver_count": 12012,
+        "is_experimental": false,
+        "variance": 0.32273013143595264,
+        "difficulty": -273,
+        "color": "grey"
+      },
+      "abc423_c": {
+        "name": "Lock All Doors ",
         "point": 300.0,
-        "solver_count": 12815,
+        "solver_count": 7772,
         "is_experimental": false,
-        "variance": 0.7367924161077289,
-        "difficulty": 38,
+        "variance": 0.46797542057201424,
+        "difficulty": 376,
         "color": "grey"
       },
-      "abc369_b": {
-        "name": "Piano 3",
-        "point": 200.0,
-        "solver_count": 14113,
-        "is_experimental": false,
-        "variance": 0.3233391336588111,
-        "difficulty": -344,
-        "color": "grey"
-      },
-      "abc398_a": {
-        "name": "Doors in the Center",
+      "abc436_a": {
+        "name": "o-padding",
         "point": 100.0,
-        "solver_count": 15879,
+        "solver_count": 14579,
         "is_experimental": false,
-        "variance": 0.6996077040445151,
-        "difficulty": -1093,
+        "variance": 0.9270568207104132,
+        "difficulty": -1226,
         "color": "grey"
       }
     },
@@ -31701,15 +31683,6 @@
         "is_experimental": false,
         "variance": 1.1430314141178042,
         "difficulty": -1139,
-        "color": "grey"
-      },
-      "abc341_a": {
-        "name": "Print 341",
-        "point": 100.0,
-        "solver_count": 19330,
-        "is_experimental": false,
-        "variance": 1.0472204475476405,
-        "difficulty": -1033,
         "color": "grey"
       },
       "abc417_b": {
@@ -32549,7 +32522,7 @@
         "color": "cyan"
       }
     },
-    "adt_easy_20261006_2": {
+    "adt_all_20261218_1": {
       "abc232_a": {
         "name": "QQ solver",
         "point": 100.0,
@@ -32559,23 +32532,115 @@
         "difficulty": -1137,
         "color": "grey"
       },
-      "abc297_c": {
-        "name": "PC on the Table",
-        "point": 300.0,
-        "solver_count": 12216,
+      "abc292_b": {
+        "name": "Yellow and Red Card",
+        "point": 200.0,
+        "solver_count": 14018,
         "is_experimental": false,
-        "variance": 0.33145723104188296,
-        "difficulty": -172,
+        "variance": 0.3819808672960667,
+        "difficulty": -534,
         "color": "grey"
       },
-      "abc334_b": {
-        "name": "Christmas Trees",
-        "point": 250.0,
-        "solver_count": 10989,
+      "abc341_a": {
+        "name": "Print 341",
+        "point": 100.0,
+        "solver_count": 19330,
         "is_experimental": false,
-        "variance": 0.9859245232949333,
-        "difficulty": 479,
+        "variance": 1.0472204475476405,
+        "difficulty": -1033,
+        "color": "grey"
+      },
+      "abc348_f": {
+        "name": "Oddly Similar",
+        "point": 550.0,
+        "solver_count": 2657,
+        "is_experimental": false,
+        "variance": 0.3977215781807392,
+        "difficulty": 1955,
+        "color": "blue"
+      },
+      "abc349_d": {
+        "name": "Divide Interval",
+        "point": 450.0,
+        "solver_count": 7625,
+        "is_experimental": false,
+        "variance": 0.37086955905475905,
+        "difficulty": 832,
+        "color": "green"
+      },
+      "abc381_e": {
+        "name": "11/22 Subsequence",
+        "point": 500.0,
+        "solver_count": 3671,
+        "is_experimental": false,
+        "variance": 0.3499366516186162,
+        "difficulty": 1396,
+        "color": "cyan"
+      },
+      "abc395_c": {
+        "name": "Shortest Duplicate Subarray",
+        "point": 300.0,
+        "solver_count": 13763,
+        "is_experimental": false,
+        "variance": 0.5847644289903094,
+        "difficulty": 36,
+        "color": "grey"
+      },
+      "abc427_c": {
+        "name": "Bipartize",
+        "point": 350.0,
+        "solver_count": 7888,
+        "is_experimental": false,
+        "variance": 0.551209490183015,
+        "difficulty": 629,
         "color": "brown"
+      },
+      "abc440_b": {
+        "name": "Trifecta",
+        "point": 200.0,
+        "solver_count": 14179,
+        "is_experimental": false,
+        "variance": 0.46984455003268183,
+        "difficulty": -675,
+        "color": "grey"
+      }
+    },
+    "adt_easy_20261112_1": {
+      "abc232_b": {
+        "name": "Caesar Cipher",
+        "point": 200.0,
+        "solver_count": 11307,
+        "is_experimental": false,
+        "variance": 0.5137363020407206,
+        "difficulty": -234,
+        "color": "grey"
+      },
+      "abc296_c": {
+        "name": "Gap Existence",
+        "point": 300.0,
+        "solver_count": 12815,
+        "is_experimental": false,
+        "variance": 0.7367924161077289,
+        "difficulty": 38,
+        "color": "grey"
+      },
+      "abc369_b": {
+        "name": "Piano 3",
+        "point": 200.0,
+        "solver_count": 14113,
+        "is_experimental": false,
+        "variance": 0.3233391336588111,
+        "difficulty": -344,
+        "color": "grey"
+      },
+      "abc398_a": {
+        "name": "Doors in the Center",
+        "point": 100.0,
+        "solver_count": 15879,
+        "is_experimental": false,
+        "variance": 0.6996077040445151,
+        "difficulty": -1093,
+        "color": "grey"
       }
     },
     "adt_all_20261207_2": {
@@ -34668,15 +34733,6 @@
         "variance": 0.3825535718914952,
         "difficulty": 1318,
         "color": "cyan"
-      },
-      "abc348_f": {
-        "name": "Oddly Similar",
-        "point": 550.0,
-        "solver_count": 2657,
-        "is_experimental": false,
-        "variance": 0.3977215781807392,
-        "difficulty": 1955,
-        "color": "blue"
       }
     },
     "adt_all_20261013_1": {
@@ -35478,24 +35534,6 @@
         "variance": 0.3736656600491257,
         "difficulty": 730,
         "color": "brown"
-      },
-      "abc427_c": {
-        "name": "Bipartize",
-        "point": 350.0,
-        "solver_count": 7888,
-        "is_experimental": false,
-        "variance": 0.551209490183015,
-        "difficulty": 629,
-        "color": "brown"
-      },
-      "abc436_a": {
-        "name": "o-padding",
-        "point": 100.0,
-        "solver_count": 14579,
-        "is_experimental": false,
-        "variance": 0.9270568207104132,
-        "difficulty": -1226,
-        "color": "grey"
       },
       "abc438_a": {
         "name": "First Contest of the Year",
@@ -36620,15 +36658,6 @@
         "is_experimental": false,
         "variance": 0.6247717440456173,
         "difficulty": -984,
-        "color": "grey"
-      },
-      "abc284_b": {
-        "name": "Multi Test Cases",
-        "point": 200.0,
-        "solver_count": 16017,
-        "is_experimental": false,
-        "variance": 0.4475977329938352,
-        "difficulty": -936,
         "color": "grey"
       },
       "abc306_a": {
@@ -38262,7 +38291,7 @@
         "color": "blue"
       }
     },
-    "adt_medium_20240423_3": {
+    "adt_all_20261218_2": {
       "abc283_d": {
         "name": "Scope",
         "point": 400.0,
@@ -38271,6 +38300,33 @@
         "variance": 0.4228037851124065,
         "difficulty": 453,
         "color": "brown"
+      },
+      "abc297_f": {
+        "name": "Minimum Bounding Box 2",
+        "point": 500.0,
+        "solver_count": 1801,
+        "is_experimental": false,
+        "variance": 0.3124099800590327,
+        "difficulty": 1990,
+        "color": "blue"
+      },
+      "abc333_c": {
+        "name": "Repunit Trio",
+        "point": 300.0,
+        "solver_count": 13309,
+        "is_experimental": false,
+        "variance": 0.720733892533215,
+        "difficulty": 224,
+        "color": "grey"
+      },
+      "abc478_e": {
+        "name": "lt and le",
+        "point": 475.0,
+        "solver_count": 3272,
+        "is_experimental": false,
+        "variance": 0.3793454040573335,
+        "difficulty": 1376,
+        "color": "cyan"
       }
     },
     "adt_all_20261125_1": {
@@ -38831,26 +38887,6 @@
         "color": "green"
       }
     },
-    "adt_easy_20260902_2": {
-      "abc292_b": {
-        "name": "Yellow and Red Card",
-        "point": 200.0,
-        "solver_count": 14018,
-        "is_experimental": false,
-        "variance": 0.3819808672960667,
-        "difficulty": -534,
-        "color": "grey"
-      },
-      "abc368_b": {
-        "name": "Decrease 2 max elements",
-        "point": 200.0,
-        "solver_count": 14175,
-        "is_experimental": false,
-        "variance": 0.45183054931538813,
-        "difficulty": -384,
-        "color": "grey"
-      }
-    },
     "adt_all_20261026_2": {
       "abc292_c": {
         "name": "Four Variables",
@@ -39171,6 +39207,26 @@
         "color": "grey"
       }
     },
+    "adt_easy_20261006_2": {
+      "abc297_c": {
+        "name": "PC on the Table",
+        "point": 300.0,
+        "solver_count": 12216,
+        "is_experimental": false,
+        "variance": 0.33145723104188296,
+        "difficulty": -172,
+        "color": "grey"
+      },
+      "abc334_b": {
+        "name": "Christmas Trees",
+        "point": 250.0,
+        "solver_count": 10989,
+        "is_experimental": false,
+        "variance": 0.9859245232949333,
+        "difficulty": 479,
+        "color": "brown"
+      }
+    },
     "adt_medium_20240116_1": {
       "abc297_d": {
         "name": "Count Subtractions",
@@ -39191,17 +39247,6 @@
         "variance": 0.5179981772329793,
         "difficulty": 1176,
         "color": "green"
-      }
-    },
-    "adt_hard_20240125_3": {
-      "abc297_f": {
-        "name": "Minimum Bounding Box 2",
-        "point": 500.0,
-        "solver_count": 1801,
-        "is_experimental": false,
-        "variance": 0.3124099800590327,
-        "difficulty": 1990,
-        "color": "blue"
       }
     },
     "adt_easy_20261120_1": {
@@ -41102,35 +41147,6 @@
         "color": "green"
       }
     },
-    "adt_easy_20260915_1": {
-      "abc333_c": {
-        "name": "Repunit Trio",
-        "point": 300.0,
-        "solver_count": 13309,
-        "is_experimental": false,
-        "variance": 0.720733892533215,
-        "difficulty": 224,
-        "color": "grey"
-      },
-      "abc339_b": {
-        "name": "Langton's Takahashi",
-        "point": 250.0,
-        "solver_count": 12535,
-        "is_experimental": false,
-        "variance": 0.47881891692219525,
-        "difficulty": 126,
-        "color": "grey"
-      },
-      "abc439_a": {
-        "name": "2^n - 2*n",
-        "point": 100.0,
-        "solver_count": 14039,
-        "is_experimental": false,
-        "variance": 1.2950853136748783,
-        "difficulty": -1184,
-        "color": "grey"
-      }
-    },
     "adt_all_20260714_1": {
       "abc333_f": {
         "name": "Bomb Game 2",
@@ -41171,15 +41187,6 @@
         "variance": 0.21384186177257644,
         "difficulty": 1195,
         "color": "green"
-      },
-      "abc395_c": {
-        "name": "Shortest Duplicate Subarray",
-        "point": 300.0,
-        "solver_count": 13763,
-        "is_experimental": false,
-        "variance": 0.5847644289903094,
-        "difficulty": 36,
-        "color": "grey"
       },
       "abc467_f": {
         "name": "Email Scheduling Optimization",
@@ -41429,6 +41436,26 @@
         "variance": 0.4206754884505948,
         "difficulty": 1296,
         "color": "cyan"
+      }
+    },
+    "adt_easy_20260915_1": {
+      "abc339_b": {
+        "name": "Langton's Takahashi",
+        "point": 250.0,
+        "solver_count": 12535,
+        "is_experimental": false,
+        "variance": 0.47881891692219525,
+        "difficulty": 126,
+        "color": "grey"
+      },
+      "abc439_a": {
+        "name": "2^n - 2*n",
+        "point": 100.0,
+        "solver_count": 14039,
+        "is_experimental": false,
+        "variance": 1.2950853136748783,
+        "difficulty": -1184,
+        "color": "grey"
       }
     },
     "adt_hard_20240321_3": {
@@ -41699,15 +41726,6 @@
         "is_experimental": false,
         "variance": 0.45742686986180175,
         "difficulty": 926,
-        "color": "green"
-      },
-      "abc349_d": {
-        "name": "Divide Interval",
-        "point": 450.0,
-        "solver_count": 7625,
-        "is_experimental": false,
-        "variance": 0.37086955905475905,
-        "difficulty": 832,
         "color": "green"
       },
       "abc397_e": {
@@ -42348,6 +42366,17 @@
         "color": "green"
       }
     },
+    "adt_easy_20260902_2": {
+      "abc368_b": {
+        "name": "Decrease 2 max elements",
+        "point": 200.0,
+        "solver_count": 14175,
+        "is_experimental": false,
+        "variance": 0.45183054931538813,
+        "difficulty": -384,
+        "color": "grey"
+      }
+    },
     "adt_medium_20241023_3": {
       "abc368_c": {
         "name": "Triple Attack",
@@ -42826,17 +42855,6 @@
         "variance": 0.48822161725038565,
         "difficulty": 921,
         "color": "green"
-      }
-    },
-    "adt_hard_20250101_3": {
-      "abc381_e": {
-        "name": "11/22 Subsequence",
-        "point": 500.0,
-        "solver_count": 3671,
-        "is_experimental": false,
-        "variance": 0.3499366516186162,
-        "difficulty": 1396,
-        "color": "cyan"
       }
     },
     "adt_hard_20250429_3": {
@@ -43524,15 +43542,6 @@
         "variance": 0.45348789741639184,
         "difficulty": 607,
         "color": "brown"
-      },
-      "abc420_b": {
-        "name": "Most Minority",
-        "point": 200.0,
-        "solver_count": 12012,
-        "is_experimental": false,
-        "variance": 0.32273013143595264,
-        "difficulty": -273,
-        "color": "grey"
       }
     },
     "adt_hard_20250807_3": {
@@ -44079,17 +44088,6 @@
         "variance": 0.44230123875686456,
         "difficulty": 1226,
         "color": "cyan"
-      }
-    },
-    "adt_easy_20260925_1": {
-      "abc440_b": {
-        "name": "Trifecta",
-        "point": 200.0,
-        "solver_count": 14179,
-        "is_experimental": false,
-        "variance": 0.46984455003268183,
-        "difficulty": -675,
-        "color": "grey"
       }
     },
     "adt_all_20260928_2": {
