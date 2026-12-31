@@ -11,7 +11,7 @@
     "300.0": {
       "cyan": 9,
       "green": 31,
-      "brown": 68,
+      "brown": 67,
       "grey": 73
     },
     "500.0": {
@@ -26,7 +26,7 @@
       "blue": 14,
       "cyan": 45,
       "green": 54,
-      "brown": 46,
+      "brown": 45,
       "grey": 4,
       "yellow": 1
     },
@@ -327,16 +327,12 @@
     },
     "300.0": {
       "grey": 145,
-      "brown": 74,
+      "brown": 75,
       "green": 14,
       "cyan": 4
     },
-    "250.0": {
-      "grey": 29,
-      "brown": 2
-    },
     "400.0": {
-      "brown": 94,
+      "brown": 95,
       "green": 88,
       "cyan": 19,
       "grey": 8,
@@ -376,6 +372,10 @@
       "brown": 11,
       "green": 34
     },
+    "250.0": {
+      "grey": 29,
+      "brown": 2
+    },
     "475.0": {
       "cyan": 32,
       "yellow": 2,
@@ -392,8 +392,8 @@
       "cyan": 1
     },
     "600.0": {
-      "grey": 1,
       "brown": 1,
+      "grey": 1,
       "blue": 12,
       "orange": 6,
       "yellow": 8,
